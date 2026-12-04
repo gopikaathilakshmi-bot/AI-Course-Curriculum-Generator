@@ -1,0 +1,873 @@
+{
+  "course": {
+    "curriculum_id": "CUR-20261204-2402C3",
+    "course_name": "Data Science with Python",
+    "category": "Data Science",
+    "effective_template_category": "Data Science",
+    "semantic_match_score": 1.0,
+    "difficulty": "Intermediate",
+    "duration_weeks": 16,
+    "total_estimated_hours": 112,
+    "hours_per_week": 7,
+    "num_modules": 7,
+    "target_audience": "Junior analysts and software engineers transitioning into data science",
+    "learning_objectives": "Perform NumPy numerical computing, Pandas wrangling, statistical hypothesis testing, A/B experimentation, and executive BI storytelling.",
+    "objectives_inferred": false,
+    "industry_domain": "FinTech & Banking",
+    "industry_context": {
+      "use_case": "fraud detection, credit risk scoring, and payment reconciliation",
+      "sample_dataset": "financial ledger transactions and credit risk profiles",
+      "project_angle": "real-time risk and transaction monitoring system"
+    },
+    "course_description": "A intermediate-level, 16-week curriculum on Data Science with Python designed for Junior analysts and software engineers transitioning into data science. Aligned with FinTech & Banking standards, the program emphasizes fraud detection, credit risk scoring, and payment reconciliation through structured modules, measurable Bloom's Taxonomy learning outcomes, and hands-on assessments.",
+    "extracted_keywords": [
+      "Data Science",
+      "Python Perform",
+      "Perform Numpy",
+      "Numpy Numerical",
+      "Numerical Computing",
+      "Pandas",
+      "Wrangling",
+      "Statistical",
+      "Hypothesis",
+      "Testing"
+    ],
+    "prerequisites": [
+      "Comfortable with Python functions, lists, and dictionaries",
+      "Foundational probability and SQL basics"
+    ],
+    "tools_and_technologies": [
+      "Python",
+      "Pandas & NumPy",
+      "Matplotlib / Plotly / ECharts",
+      "JupyterLab",
+      "SciPy & Statsmodels",
+      "SQL"
+    ],
+    "recommended_resources": [
+      {
+        "title": "Python for Data Analysis (Wes McKinney)",
+        "type": "Book",
+        "level": "Beginner/Intermediate"
+      },
+      {
+        "title": "Pandas Official User Guide",
+        "type": "Documentation",
+        "level": "All"
+      },
+      {
+        "title": "Think Stats: Exploratory Data Analysis",
+        "type": "Book",
+        "level": "Intermediate"
+      },
+      {
+        "title": "Kaggle Learn & Data Visualization Galleries",
+        "type": "Interactive Lab",
+        "level": "All"
+      }
+    ],
+    "created_at": "2026-12-04 13:49 UTC"
+  },
+  "modules": [
+    {
+      "module_number": 1,
+      "title": "Numerical Computing with NumPy",
+      "focus": "vectorized arrays, broadcasting, and numerical operations",
+      "duration_weeks": 2,
+      "week_label": "Weeks 1–2",
+      "estimated_hours": 14,
+      "prerequisite_modules": [],
+      "topics": [
+        "N-Dimensional Arrays (ndarray) and Memory Layout",
+        "Vectorized Operations vs. Python Loops",
+        "Indexing, Slicing, Boolean Masking, and Fancy Indexing",
+        "Array Broadcasting and Linear Algebra Primitives",
+        "Random Number Generation and Simulation Basics"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Remember",
+          "bloom_order": 1,
+          "action_verb": "define",
+          "statement": "By the end of this module, students will be able to define fundamental concepts of N-Dimensional Arrays and Memory Layout within FinTech."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "apply",
+          "statement": "By the end of this module, students will be able to apply structured solutions utilizing Vectorized Operations vs. Python Loops in realistic scenarios."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "differentiate",
+          "statement": "By the end of this module, students will be able to differentiate Indexing, Slicing, Boolean Masking, and Fancy Indexing patterns and bottlenecks across FinTech systems."
+        },
+        {
+          "bloom_level": "Remember",
+          "bloom_order": 1,
+          "action_verb": "describe",
+          "statement": "By the end of this module, students will be able to describe core principles and terminology related to Array Broadcasting and Linear Algebra Primitives."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 1 Quiz: Numerical Computing with NumPy",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 1",
+          "module_number": 1,
+          "duration": "40 minutes",
+          "weight": 3,
+          "description": "Timed conceptual and scenario-based knowledge check covering Numerical Computing with NumPy (N-Dimensional Arrays (ndarray) and Memory Layout, Vectorized Operations vs. Python Loops)."
+        },
+        {
+          "title": "Module 1 Practical Assignment: Numerical Computing with NumPy",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 1",
+          "module_number": 1,
+          "duration": "3 hours",
+          "weight": 5,
+          "description": "Hands-on guided lab requiring learners to implement Numerical Computing with NumPy workflows with FinTech datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "title": "Data Manipulation & Wrangling with Pandas",
+      "focus": "DataFrames, indexing, grouping, merging, and reshaping",
+      "duration_weeks": 2,
+      "week_label": "Weeks 3–4",
+      "estimated_hours": 14,
+      "prerequisite_modules": [
+        "Module 1"
+      ],
+      "topics": [
+        "Series and DataFrames: Construction and Inspection",
+        "Filtering, Sorting, and Multi-Index Selection",
+        "GroupBy Aggregations, Pivot Tables, and Cross-Tabs",
+        "Merging, Joining, and Concatenating Multi-Source Datasets",
+        "Handling Dates, Timezones, and Rolling Windows",
+        "FinTech Case Walkthrough: Python Perform"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "summarize",
+          "statement": "By the end of this module, students will be able to summarize key trade-offs and principles underlying Series and DataFrames: Construction and Inspection."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "execute",
+          "statement": "By the end of this module, students will be able to execute Filtering, Sorting, and Multi-Index Selection techniques to solve practical FinTech problems."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "diagnose",
+          "statement": "By the end of this module, students will be able to diagnose complex requirements and select appropriate GroupBy Aggregations, Pivot Tables, and Cross-Tabs approaches."
+        },
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "compare",
+          "statement": "By the end of this module, students will be able to compare how Merging, Joining, and Concatenating Multi-Source Datasets operates in FinTech workflows."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 2 Case Study: Data Manipulation & Wrangling with Pandas",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 2",
+          "module_number": 2,
+          "duration": "2.5 hours",
+          "weight": 4,
+          "description": "Analytical industry case study examining real-world FinTech challenges related to Data Manipulation & Wrangling with Pandas and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 2 Practical Assignment: Data Manipulation & Wrangling with Pandas",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 2",
+          "module_number": 2,
+          "duration": "3 hours",
+          "weight": 5,
+          "description": "Hands-on guided lab requiring learners to implement Data Manipulation & Wrangling with Pandas workflows with FinTech datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "title": "Data Cleaning, Imputation & Quality Engineering",
+      "focus": "missing data strategies, outlier treatment, and schema validation",
+      "duration_weeks": 2,
+      "week_label": "Weeks 5–6",
+      "estimated_hours": 14,
+      "prerequisite_modules": [
+        "Module 2"
+      ],
+      "topics": [
+        "Diagnosing Missingness (MCAR, MAR, MNAR) and Imputation",
+        "Detecting and Treating Outliers (IQR, Z-Score, Winsorization)",
+        "Deduplication, String Normalization, and Regex Cleaning",
+        "Handling Class Imbalance and Data Leakage Checks",
+        "Automated Data Quality Assertions and Pipelines"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "interpret",
+          "statement": "By the end of this module, students will be able to interpret how Diagnosing Missingness and Imputation operates in FinTech workflows."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "demonstrate",
+          "statement": "By the end of this module, students will be able to demonstrate structured solutions utilizing Detecting and Treating Outliers in realistic scenarios."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "investigate",
+          "statement": "By the end of this module, students will be able to investigate Deduplication, String Normalization, and Regex Cleaning patterns and bottlenecks across FinTech systems."
+        },
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "illustrate",
+          "statement": "By the end of this module, students will be able to illustrate key trade-offs and principles underlying Handling Class Imbalance and Data Leakage Checks."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 3 Quiz: Data Cleaning, Imputation & Quality Engineering",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 3",
+          "module_number": 3,
+          "duration": "40 minutes",
+          "weight": 3,
+          "description": "Timed conceptual and scenario-based knowledge check covering Data Cleaning, Imputation & Quality Engineering (Diagnosing Missingness (MCAR, MAR, MNAR) and Imputation, Detecting and Treating Outliers (IQR, Z-Score, Winsorization))."
+        },
+        {
+          "title": "Module 3 Mini Project: Data Cleaning, Imputation & Quality Engineering",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 3",
+          "module_number": 3,
+          "duration": "6 hours",
+          "weight": 8,
+          "description": "Applied milestone project integrating Diagnosing Missingness (MCAR, MAR, MNAR) and Imputation, Detecting and Treating Outliers (IQR, Z-Score, Winsorization) into a working FinTech-aligned prototype with documentation."
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "title": "Exploratory Data Analysis (EDA) & Data Storytelling",
+      "focus": "univariate/multivariate analysis and executive visualizations",
+      "duration_weeks": 2,
+      "week_label": "Weeks 7–8",
+      "estimated_hours": 14,
+      "prerequisite_modules": [
+        "Module 3"
+      ],
+      "topics": [
+        "Univariate Distributions, Skewness, and Kurtosis",
+        "Bivariate Correlation, Covariance, and Pairwise Analysis",
+        "Designing Effective Charts: Bar, Line, Box, Heatmap, Scatter",
+        "Interactive Visualizations with Plotly and ECharts",
+        "Executive Data Storytelling and Insight Synthesis",
+        "FinTech Case Walkthrough: Numpy Numerical"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "demonstrate",
+          "statement": "By the end of this module, students will be able to demonstrate structured solutions utilizing Univariate Distributions, Skewness, and Kurtosis in realistic scenarios."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "investigate",
+          "statement": "By the end of this module, students will be able to investigate Bivariate Correlation, Covariance, and Pairwise Analysis patterns and bottlenecks across FinTech systems."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "assess",
+          "statement": "By the end of this module, students will be able to assess competing architectures and defend design decisions for Designing Effective Charts: Bar, Line, Box, Heatmap, Scatter."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "solve",
+          "statement": "By the end of this module, students will be able to solve Interactive Visualizations with Plotly and ECharts techniques to solve practical FinTech problems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 4 Case Study: Exploratory Data Analysis (EDA) & Data Storytelling",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 4",
+          "module_number": 4,
+          "duration": "2.5 hours",
+          "weight": 4,
+          "description": "Analytical industry case study examining real-world FinTech challenges related to Exploratory Data Analysis (EDA) & Data Storytelling and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 4 Practical Assignment: Exploratory Data Analysis (EDA) & Data Storytelling",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 4",
+          "module_number": 4,
+          "duration": "3 hours",
+          "weight": 5,
+          "description": "Hands-on guided lab requiring learners to implement Exploratory Data Analysis (EDA) & Data Storytelling workflows with FinTech datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "title": "Probability & Statistical Inference",
+      "focus": "distributions, confidence intervals, and hypothesis testing",
+      "duration_weeks": 2,
+      "week_label": "Weeks 9–10",
+      "estimated_hours": 14,
+      "prerequisite_modules": [
+        "Module 4"
+      ],
+      "topics": [
+        "Probability Distributions (Normal, Binomial, Poisson)",
+        "Sampling Theory and Central Limit Theorem",
+        "Confidence Intervals and Standard Error Estimation",
+        "Parametric & Non-Parametric Hypothesis Tests (t-test, Chi-Square, Mann-Whitney)",
+        "ANOVA, Multiple Testing Correction, and Statistical Power"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "build",
+          "statement": "By the end of this module, students will be able to build Probability Distributions techniques to solve practical FinTech problems."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "deconstruct",
+          "statement": "By the end of this module, students will be able to deconstruct complex requirements and select appropriate Sampling Theory and Central Limit Theorem approaches."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "audit",
+          "statement": "By the end of this module, students will be able to audit the effectiveness and reliability of Confidence Intervals and Standard Error Estimation solutions for FinTech."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "implement",
+          "statement": "By the end of this module, students will be able to implement structured solutions utilizing Parametric & Non-Parametric Hypothesis Tests in realistic scenarios."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 5 Quiz: Probability & Statistical Inference",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 5",
+          "module_number": 5,
+          "duration": "40 minutes",
+          "weight": 4,
+          "description": "Timed conceptual and scenario-based knowledge check covering Probability & Statistical Inference (Probability Distributions (Normal, Binomial, Poisson), Sampling Theory and Central Limit Theorem)."
+        },
+        {
+          "title": "Module 5 Practical Assignment: Probability & Statistical Inference",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 5",
+          "module_number": 5,
+          "duration": "3 hours",
+          "weight": 6,
+          "description": "Hands-on guided lab requiring learners to implement Probability & Statistical Inference workflows with FinTech datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 6,
+      "title": "SQL & Data Acquisition from APIs and Databases",
+      "focus": "analytical SQL queries, window functions, and API ingestion",
+      "duration_weeks": 3,
+      "week_label": "Weeks 11–13",
+      "estimated_hours": 21,
+      "prerequisite_modules": [
+        "Module 5"
+      ],
+      "topics": [
+        "Analytical SQL: Joins, CTEs, and Subqueries",
+        "SQL Window Functions (ROW_NUMBER, RANK, LAG/LEAD)",
+        "Connecting Python to SQL Databases with SQLAlchemy",
+        "Ingesting Data from REST APIs and Web Endpoints",
+        "Efficient Storage Formats: Parquet, Feather, and Arrow",
+        "FinTech Case Walkthrough: Pandas"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "deconstruct",
+          "statement": "By the end of this module, students will be able to deconstruct complex requirements and select appropriate Analytical SQL: Joins, CTEs, and Subqueries approaches."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "audit",
+          "statement": "By the end of this module, students will be able to audit the effectiveness and reliability of SQL Window Functions solutions for FinTech."
+        },
+        {
+          "bloom_level": "Create",
+          "bloom_order": 6,
+          "action_verb": "design",
+          "statement": "By the end of this module, students will be able to design scalable, production-ready components integrating Connecting Python to SQL Databases with SQLAlchemy."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "examine",
+          "statement": "By the end of this module, students will be able to examine Ingesting Data from REST APIs and Web Endpoints patterns and bottlenecks across FinTech systems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 6 Case Study: SQL & Data Acquisition from APIs and Databases",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 6",
+          "module_number": 6,
+          "duration": "2.5 hours",
+          "weight": 4,
+          "description": "Analytical industry case study examining real-world FinTech challenges related to SQL & Data Acquisition from APIs and Databases and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 6 Mini Project: SQL & Data Acquisition from APIs and Databases",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 6",
+          "module_number": 6,
+          "duration": "6 hours",
+          "weight": 7,
+          "description": "Applied milestone project integrating Analytical SQL: Joins, CTEs, and Subqueries, SQL Window Functions (ROW_NUMBER, RANK, LAG/LEAD) into a working FinTech-aligned prototype with documentation."
+        }
+      ]
+    },
+    {
+      "module_number": 7,
+      "title": "Experimentation & A/B Testing Frameworks",
+      "focus": "randomized controlled trials, uplift metrics, and pitfalls",
+      "duration_weeks": 3,
+      "week_label": "Weeks 14–16",
+      "estimated_hours": 21,
+      "prerequisite_modules": [
+        "Module 6"
+      ],
+      "topics": [
+        "Designing Controlled A/B and Multivariate Experiments",
+        "Minimum Detectable Effect and Sample Size Calculation",
+        "Evaluating Novelty Effects, Network Interference, and Peeking",
+        "Sequential Testing and Bayesian A/B Analysis",
+        "Communicating Experiment Results to Product Stakeholders",
+        "Applied Wrangling for FinTech Scenarios"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "profile",
+          "statement": "By the end of this module, students will be able to profile Designing Controlled A/B and Multivariate Experiments patterns and bottlenecks across FinTech systems."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "evaluate",
+          "statement": "By the end of this module, students will be able to evaluate competing architectures and defend design decisions for Minimum Detectable Effect and Sample Size Calculation."
+        },
+        {
+          "bloom_level": "Create",
+          "bloom_order": 6,
+          "action_verb": "architect",
+          "statement": "By the end of this module, students will be able to architect an end-to-end Evaluating Novelty Effects, Network Interference, and Peeking deliverable tailored to FinTech use cases."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "differentiate",
+          "statement": "By the end of this module, students will be able to differentiate complex requirements and select appropriate Sequential Testing and Bayesian A/B Analysis approaches."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 7 Quiz: Experimentation & A/B Testing Frameworks",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 7",
+          "module_number": 7,
+          "duration": "40 minutes",
+          "weight": 4,
+          "description": "Timed conceptual and scenario-based knowledge check covering Experimentation & A/B Testing Frameworks (Designing Controlled A/B and Multivariate Experiments, Minimum Detectable Effect and Sample Size Calculation)."
+        },
+        {
+          "title": "Module 7 Mini Project: Experimentation & A/B Testing Frameworks",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 7",
+          "module_number": 7,
+          "duration": "6 hours",
+          "weight": 8,
+          "description": "Applied milestone project integrating Designing Controlled A/B and Multivariate Experiments, Minimum Detectable Effect and Sample Size Calculation into a working FinTech-aligned prototype with documentation."
+        }
+      ]
+    }
+  ],
+  "culminating_assessments": [
+    {
+      "title": "Data Science with Python — Comprehensive Final Examination",
+      "type": "Final Examination",
+      "scope": "course",
+      "scope_label": "Course Final",
+      "module_number": null,
+      "duration": "2.5 hours",
+      "weight": 15,
+      "description": "Comprehensive cumulative assessment testing theoretical mastery, architectural reasoning, and problem solving across all modules of Data Science with Python."
+    },
+    {
+      "title": "FinTech Industry Capstone Project",
+      "type": "Capstone Project",
+      "scope": "course",
+      "scope_label": "Capstone",
+      "module_number": null,
+      "duration": "2 weeks",
+      "weight": 15,
+      "description": "End-to-end industry capstone for Data Science with Python in the FinTech domain, including system design, implementation, testing, and stakeholder presentation."
+    }
+  ],
+  "all_assessments": [
+    {
+      "title": "Module 1 Quiz: Numerical Computing with NumPy",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 1",
+      "module_number": 1,
+      "duration": "40 minutes",
+      "weight": 3,
+      "description": "Timed conceptual and scenario-based knowledge check covering Numerical Computing with NumPy (N-Dimensional Arrays (ndarray) and Memory Layout, Vectorized Operations vs. Python Loops)."
+    },
+    {
+      "title": "Module 1 Practical Assignment: Numerical Computing with NumPy",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 1",
+      "module_number": 1,
+      "duration": "3 hours",
+      "weight": 5,
+      "description": "Hands-on guided lab requiring learners to implement Numerical Computing with NumPy workflows with FinTech datasets or scenarios."
+    },
+    {
+      "title": "Module 2 Case Study: Data Manipulation & Wrangling with Pandas",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 2",
+      "module_number": 2,
+      "duration": "2.5 hours",
+      "weight": 4,
+      "description": "Analytical industry case study examining real-world FinTech challenges related to Data Manipulation & Wrangling with Pandas and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 2 Practical Assignment: Data Manipulation & Wrangling with Pandas",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 2",
+      "module_number": 2,
+      "duration": "3 hours",
+      "weight": 5,
+      "description": "Hands-on guided lab requiring learners to implement Data Manipulation & Wrangling with Pandas workflows with FinTech datasets or scenarios."
+    },
+    {
+      "title": "Module 3 Quiz: Data Cleaning, Imputation & Quality Engineering",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 3",
+      "module_number": 3,
+      "duration": "40 minutes",
+      "weight": 3,
+      "description": "Timed conceptual and scenario-based knowledge check covering Data Cleaning, Imputation & Quality Engineering (Diagnosing Missingness (MCAR, MAR, MNAR) and Imputation, Detecting and Treating Outliers (IQR, Z-Score, Winsorization))."
+    },
+    {
+      "title": "Module 3 Mini Project: Data Cleaning, Imputation & Quality Engineering",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 3",
+      "module_number": 3,
+      "duration": "6 hours",
+      "weight": 8,
+      "description": "Applied milestone project integrating Diagnosing Missingness (MCAR, MAR, MNAR) and Imputation, Detecting and Treating Outliers (IQR, Z-Score, Winsorization) into a working FinTech-aligned prototype with documentation."
+    },
+    {
+      "title": "Module 4 Case Study: Exploratory Data Analysis (EDA) & Data Storytelling",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 4",
+      "module_number": 4,
+      "duration": "2.5 hours",
+      "weight": 4,
+      "description": "Analytical industry case study examining real-world FinTech challenges related to Exploratory Data Analysis (EDA) & Data Storytelling and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 4 Practical Assignment: Exploratory Data Analysis (EDA) & Data Storytelling",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 4",
+      "module_number": 4,
+      "duration": "3 hours",
+      "weight": 5,
+      "description": "Hands-on guided lab requiring learners to implement Exploratory Data Analysis (EDA) & Data Storytelling workflows with FinTech datasets or scenarios."
+    },
+    {
+      "title": "Module 5 Quiz: Probability & Statistical Inference",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 5",
+      "module_number": 5,
+      "duration": "40 minutes",
+      "weight": 4,
+      "description": "Timed conceptual and scenario-based knowledge check covering Probability & Statistical Inference (Probability Distributions (Normal, Binomial, Poisson), Sampling Theory and Central Limit Theorem)."
+    },
+    {
+      "title": "Module 5 Practical Assignment: Probability & Statistical Inference",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 5",
+      "module_number": 5,
+      "duration": "3 hours",
+      "weight": 6,
+      "description": "Hands-on guided lab requiring learners to implement Probability & Statistical Inference workflows with FinTech datasets or scenarios."
+    },
+    {
+      "title": "Module 6 Case Study: SQL & Data Acquisition from APIs and Databases",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 6",
+      "module_number": 6,
+      "duration": "2.5 hours",
+      "weight": 4,
+      "description": "Analytical industry case study examining real-world FinTech challenges related to SQL & Data Acquisition from APIs and Databases and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 6 Mini Project: SQL & Data Acquisition from APIs and Databases",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 6",
+      "module_number": 6,
+      "duration": "6 hours",
+      "weight": 7,
+      "description": "Applied milestone project integrating Analytical SQL: Joins, CTEs, and Subqueries, SQL Window Functions (ROW_NUMBER, RANK, LAG/LEAD) into a working FinTech-aligned prototype with documentation."
+    },
+    {
+      "title": "Module 7 Quiz: Experimentation & A/B Testing Frameworks",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 7",
+      "module_number": 7,
+      "duration": "40 minutes",
+      "weight": 4,
+      "description": "Timed conceptual and scenario-based knowledge check covering Experimentation & A/B Testing Frameworks (Designing Controlled A/B and Multivariate Experiments, Minimum Detectable Effect and Sample Size Calculation)."
+    },
+    {
+      "title": "Module 7 Mini Project: Experimentation & A/B Testing Frameworks",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 7",
+      "module_number": 7,
+      "duration": "6 hours",
+      "weight": 8,
+      "description": "Applied milestone project integrating Designing Controlled A/B and Multivariate Experiments, Minimum Detectable Effect and Sample Size Calculation into a working FinTech-aligned prototype with documentation."
+    },
+    {
+      "title": "Data Science with Python — Comprehensive Final Examination",
+      "type": "Final Examination",
+      "scope": "course",
+      "scope_label": "Course Final",
+      "module_number": null,
+      "duration": "2.5 hours",
+      "weight": 15,
+      "description": "Comprehensive cumulative assessment testing theoretical mastery, architectural reasoning, and problem solving across all modules of Data Science with Python."
+    },
+    {
+      "title": "FinTech Industry Capstone Project",
+      "type": "Capstone Project",
+      "scope": "course",
+      "scope_label": "Capstone",
+      "module_number": null,
+      "duration": "2 weeks",
+      "weight": 15,
+      "description": "End-to-end industry capstone for Data Science with Python in the FinTech domain, including system design, implementation, testing, and stakeholder presentation."
+    }
+  ],
+  "statistics": {
+    "total_modules": 7,
+    "total_topics": 39,
+    "total_learning_outcomes": 28,
+    "total_assessments": 16,
+    "total_duration_weeks": 16,
+    "total_estimated_hours": 112,
+    "total_assessment_weight": 100,
+    "avg_topics_per_module": 5.57,
+    "avg_outcomes_per_module": 4.0,
+    "bloom_distribution": [
+      {
+        "bloom_level": "Remember",
+        "count": 2,
+        "percentage": 7.1
+      },
+      {
+        "bloom_level": "Understand",
+        "count": 4,
+        "percentage": 14.3
+      },
+      {
+        "bloom_level": "Apply",
+        "count": 7,
+        "percentage": 25.0
+      },
+      {
+        "bloom_level": "Analyze",
+        "count": 9,
+        "percentage": 32.1
+      },
+      {
+        "bloom_level": "Evaluate",
+        "count": 4,
+        "percentage": 14.3
+      },
+      {
+        "bloom_level": "Create",
+        "count": 2,
+        "percentage": 7.1
+      }
+    ],
+    "assessment_distribution": [
+      {
+        "type": "Mini Project",
+        "count": 3,
+        "total_weight": 23
+      },
+      {
+        "type": "Practical Assignment",
+        "count": 4,
+        "total_weight": 21
+      },
+      {
+        "type": "Final Examination",
+        "count": 1,
+        "total_weight": 15
+      },
+      {
+        "type": "Capstone Project",
+        "count": 1,
+        "total_weight": 15
+      },
+      {
+        "type": "Quiz",
+        "count": 4,
+        "total_weight": 14
+      },
+      {
+        "type": "Case Study",
+        "count": 3,
+        "total_weight": 12
+      }
+    ],
+    "module_breakdown": [
+      {
+        "module_number": 1,
+        "title": "Numerical Computing with NumPy",
+        "week_label": "Weeks 1–2",
+        "duration_weeks": 2,
+        "estimated_hours": 14,
+        "topic_count": 5,
+        "outcome_count": 4,
+        "assessment_weight": 8
+      },
+      {
+        "module_number": 2,
+        "title": "Data Manipulation & Wrangling with Pandas",
+        "week_label": "Weeks 3–4",
+        "duration_weeks": 2,
+        "estimated_hours": 14,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 9
+      },
+      {
+        "module_number": 3,
+        "title": "Data Cleaning, Imputation & Quality Engineering",
+        "week_label": "Weeks 5–6",
+        "duration_weeks": 2,
+        "estimated_hours": 14,
+        "topic_count": 5,
+        "outcome_count": 4,
+        "assessment_weight": 11
+      },
+      {
+        "module_number": 4,
+        "title": "Exploratory Data Analysis (EDA) & Data Storytelling",
+        "week_label": "Weeks 7–8",
+        "duration_weeks": 2,
+        "estimated_hours": 14,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 9
+      },
+      {
+        "module_number": 5,
+        "title": "Probability & Statistical Inference",
+        "week_label": "Weeks 9–10",
+        "duration_weeks": 2,
+        "estimated_hours": 14,
+        "topic_count": 5,
+        "outcome_count": 4,
+        "assessment_weight": 10
+      },
+      {
+        "module_number": 6,
+        "title": "SQL & Data Acquisition from APIs and Databases",
+        "week_label": "Weeks 11–13",
+        "duration_weeks": 3,
+        "estimated_hours": 21,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 11
+      },
+      {
+        "module_number": 7,
+        "title": "Experimentation & A/B Testing Frameworks",
+        "week_label": "Weeks 14–16",
+        "duration_weeks": 3,
+        "estimated_hours": 21,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 12
+      }
+    ],
+    "nlp_metrics": {
+      "total_content_tokens": 504,
+      "unique_concepts": 258,
+      "lexical_diversity": 0.512
+    }
+  }
+}

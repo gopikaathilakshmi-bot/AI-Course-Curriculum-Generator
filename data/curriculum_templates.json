@@ -1,0 +1,1258 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "project": "AI Course Curriculum Generator",
+    "task_id": "AI-EI-007",
+    "organization": "Data Alcott Systems"
+  },
+  "bloom_taxonomy": {
+    "Remember": {
+      "order": 1,
+      "description": "Recall facts, terminology, basic concepts, and core syntax.",
+      "action_verbs": [
+        "define",
+        "identify",
+        "list",
+        "describe",
+        "recognize",
+        "recall",
+        "outline"
+      ],
+      "outcome_patterns": [
+        "By the end of this module, students will be able to {verb} fundamental concepts of {topic} within {context}.",
+        "By the end of this module, students will be able to {verb} core principles and terminology related to {topic}."
+      ],
+      "difficulty_weights": {
+        "Beginner": 0.25,
+        "Intermediate": 0.10,
+        "Advanced": 0.05
+      }
+    },
+    "Understand": {
+      "order": 2,
+      "description": "Explain ideas, interpret mechanisms, and summarize relationships.",
+      "action_verbs": [
+        "explain",
+        "summarize",
+        "interpret",
+        "classify",
+        "compare",
+        "illustrate",
+        "discuss"
+      ],
+      "outcome_patterns": [
+        "By the end of this module, students will be able to {verb} how {topic} operates in {context} workflows.",
+        "By the end of this module, students will be able to {verb} key trade-offs and principles underlying {topic}."
+      ],
+      "difficulty_weights": {
+        "Beginner": 0.28,
+        "Intermediate": 0.18,
+        "Advanced": 0.10
+      }
+    },
+    "Apply": {
+      "order": 3,
+      "description": "Use acquired knowledge and techniques to solve practical problems.",
+      "action_verbs": [
+        "implement",
+        "apply",
+        "execute",
+        "demonstrate",
+        "build",
+        "use",
+        "solve"
+      ],
+      "outcome_patterns": [
+        "By the end of this module, students will be able to {verb} {topic} techniques to solve practical {context} problems.",
+        "By the end of this module, students will be able to {verb} structured solutions utilizing {topic} in realistic scenarios."
+      ],
+      "difficulty_weights": {
+        "Beginner": 0.27,
+        "Intermediate": 0.27,
+        "Advanced": 0.20
+      }
+    },
+    "Analyze": {
+      "order": 4,
+      "description": "Examine components, diagnose issues, and differentiate patterns.",
+      "action_verbs": [
+        "analyze",
+        "examine",
+        "differentiate",
+        "diagnose",
+        "investigate",
+        "deconstruct",
+        "profile"
+      ],
+      "outcome_patterns": [
+        "By the end of this module, students will be able to {verb} {topic} patterns and bottlenecks across {context} systems.",
+        "By the end of this module, students will be able to {verb} complex requirements and select appropriate {topic} approaches."
+      ],
+      "difficulty_weights": {
+        "Beginner": 0.12,
+        "Intermediate": 0.23,
+        "Advanced": 0.25
+      }
+    },
+    "Evaluate": {
+      "order": 5,
+      "description": "Assess solution quality, justify choices, and validate performance.",
+      "action_verbs": [
+        "evaluate",
+        "critique",
+        "validate",
+        "benchmark",
+        "justify",
+        "assess",
+        "audit"
+      ],
+      "outcome_patterns": [
+        "By the end of this module, students will be able to {verb} the effectiveness and reliability of {topic} solutions for {context}.",
+        "By the end of this module, students will be able to {verb} competing architectures and defend design decisions for {topic}."
+      ],
+      "difficulty_weights": {
+        "Beginner": 0.05,
+        "Intermediate": 0.12,
+        "Advanced": 0.20
+      }
+    },
+    "Create": {
+      "order": 6,
+      "description": "Design, architect, and synthesize original end-to-end solutions.",
+      "action_verbs": [
+        "design",
+        "architect",
+        "develop",
+        "construct",
+        "synthesize",
+        "formulate",
+        "engineer"
+      ],
+      "outcome_patterns": [
+        "By the end of this module, students will be able to {verb} an end-to-end {topic} deliverable tailored to {context} use cases.",
+        "By the end of this module, students will be able to {verb} scalable, production-ready components integrating {topic}."
+      ],
+      "difficulty_weights": {
+        "Beginner": 0.03,
+        "Intermediate": 0.10,
+        "Advanced": 0.20
+      }
+    }
+  },
+  "assessment_types": {
+    "Quiz": {
+      "scope": "module",
+      "description_template": "Timed conceptual and scenario-based knowledge check covering {module_title} ({topics_summary}).",
+      "duration_by_difficulty": {
+        "Beginner": "30 minutes",
+        "Intermediate": "40 minutes",
+        "Advanced": "45 minutes"
+      },
+      "recommended_bloom": ["Remember", "Understand"]
+    },
+    "Practical Assignment": {
+      "scope": "module",
+      "description_template": "Hands-on guided lab requiring learners to implement {module_title} workflows with {industry} datasets or scenarios.",
+      "duration_by_difficulty": {
+        "Beginner": "2 hours",
+        "Intermediate": "3 hours",
+        "Advanced": "4 hours"
+      },
+      "recommended_bloom": ["Apply", "Analyze"]
+    },
+    "Case Study": {
+      "scope": "module",
+      "description_template": "Analytical industry case study examining real-world {industry} challenges related to {module_title} and proposing trade-off recommendations.",
+      "duration_by_difficulty": {
+        "Beginner": "90 minutes",
+        "Intermediate": "2.5 hours",
+        "Advanced": "3.5 hours"
+      },
+      "recommended_bloom": ["Analyze", "Evaluate"]
+    },
+    "Mini Project": {
+      "scope": "module",
+      "description_template": "Applied milestone project integrating {topics_summary} into a working {industry}-aligned prototype with documentation.",
+      "duration_by_difficulty": {
+        "Beginner": "4 hours",
+        "Intermediate": "6 hours",
+        "Advanced": "8 hours"
+      },
+      "recommended_bloom": ["Apply", "Create"]
+    },
+    "Final Examination": {
+      "scope": "course",
+      "description_template": "Comprehensive cumulative assessment testing theoretical mastery, architectural reasoning, and problem solving across all modules of {course_name}.",
+      "duration_by_difficulty": {
+        "Beginner": "2 hours",
+        "Intermediate": "2.5 hours",
+        "Advanced": "3 hours"
+      },
+      "recommended_bloom": ["Understand", "Analyze", "Evaluate"]
+    },
+    "Capstone Project": {
+      "scope": "course",
+      "description_template": "End-to-end industry capstone for {course_name} in the {industry} domain, including system design, implementation, testing, and stakeholder presentation.",
+      "duration_by_difficulty": {
+        "Beginner": "1 week",
+        "Intermediate": "2 weeks",
+        "Advanced": "3 weeks"
+      },
+      "recommended_bloom": ["Evaluate", "Create"]
+    }
+  },
+  "industry_contexts": {
+    "General Technology & Software": {
+      "use_case": "enterprise software platforms and developer productivity tools",
+      "sample_dataset": "application telemetry and product usage logs",
+      "project_angle": "scalable SaaS application workflow"
+    },
+    "Healthcare & Life Sciences": {
+      "use_case": "clinical decision support, patient triage, and EHR analytics",
+      "sample_dataset": "anonymized clinical vitals and hospital readmission records",
+      "project_angle": "HIPAA-aware clinical analytics solution"
+    },
+    "FinTech & Banking": {
+      "use_case": "fraud detection, credit risk scoring, and payment reconciliation",
+      "sample_dataset": "financial ledger transactions and credit risk profiles",
+      "project_angle": "real-time risk and transaction monitoring system"
+    },
+    "E-Commerce & Retail": {
+      "use_case": "demand forecasting, personalized recommendations, and inventory optimization",
+      "sample_dataset": "omnichannel order histories and product catalog metrics",
+      "project_angle": "customer intelligence and storefront optimization engine"
+    },
+    "Education & EdTech": {
+      "use_case": "adaptive learning paths, student retention analytics, and automated grading",
+      "sample_dataset": "learner engagement logs and assessment performance records",
+      "project_angle": "intelligent learning management analytics module"
+    },
+    "Manufacturing & IoT": {
+      "use_case": "predictive maintenance, quality inspection, and supply-chain telemetry",
+      "sample_dataset": "sensor time-series streams and equipment fault logs",
+      "project_angle": "smart factory monitoring and anomaly alert pipeline"
+    },
+    "Cybersecurity & Defense": {
+      "use_case": "threat intelligence, intrusion detection, and zero-trust governance",
+      "sample_dataset": "SIEM security events and network traffic captures",
+      "project_angle": "automated threat triage and compliance dashboard"
+    },
+    "Media, Entertainment & Telecom": {
+      "use_case": "content personalization, churn prediction, and streaming QoS analytics",
+      "sample_dataset": "subscriber watch histories and network latency telemetry",
+      "project_angle": "high-throughput media engagement and churn platform"
+    }
+  },
+  "categories": {
+    "Programming": {
+      "keywords": ["python", "programming", "code", "algorithm", "oop", "data structures", "functions", "testing", "git", "debugging", "software", "syntax"],
+      "tools": ["Python 3.11+", "VS Code", "Git & GitHub", "pytest", "Virtual Environments (venv)"],
+      "prerequisites": {
+        "Beginner": ["Basic computer literacy and file management", "Logical reasoning and high-school mathematics"],
+        "Intermediate": ["Proficiency in core programming syntax and loops", "Familiarity with functions and basic data structures"],
+        "Advanced": ["Strong command of OOP and standard data structures", "Experience with Git version control and debugging"]
+      },
+      "resources": [
+        {"title": "Official Python Documentation & Tutorial", "type": "Documentation", "level": "All"},
+        {"title": "Automate the Boring Stuff with Python", "type": "Book", "level": "Beginner"},
+        {"title": "Fluent Python (Luciano Ramalho)", "type": "Book", "level": "Intermediate/Advanced"},
+        {"title": "Real Python & Exercism Track", "type": "Interactive Lab", "level": "All"}
+      ],
+      "module_blueprints": [
+        {
+          "title": "Programming Foundations & Development Setup",
+          "focus": "environment setup, syntax, variables, and basic I/O",
+          "difficulty_fit": ["Beginner"],
+          "topics": [
+            "Installing Runtime & Configuring IDE Workflows",
+            "Variables, Primitive Data Types, and Type Casting",
+            "Arithmetic, Logical, and Comparison Operators",
+            "Standard Input/Output and String Formatting",
+            "Writing Clean, PEP-8 Compliant Scripts"
+          ]
+        },
+        {
+          "title": "Control Flow & Algorithmic Thinking",
+          "focus": "conditional logic, iteration patterns, and problem decomposition",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Conditional Branching (if/elif/else) and Guard Clauses",
+            "Deterministic Loops (for) and Sentinel Loops (while)",
+            "Loop Control (break, continue) and Nested Iteration",
+            "Problem Decomposition with Pseudocode and Flowcharts",
+            "Tracing Execution and Off-by-One Edge Cases"
+          ]
+        },
+        {
+          "title": "Functions, Scope & Modular Code Design",
+          "focus": "reusable functions, scope rules, and modular packages",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Defining Functions, Positional and Keyword Arguments",
+            "Return Values, Default Parameters, and *args/**kwargs",
+            "Variable Scope, Closures, and Pure Functions",
+            "Lambda Expressions and Higher-Order Functions",
+            "Organizing Code into Reusable Modules and Packages"
+          ]
+        },
+        {
+          "title": "Core Data Structures & Collections",
+          "focus": "lists, dictionaries, sets, tuples, and comprehensions",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Lists, Slicing, and In-Place vs. Out-of-Place Operations",
+            "Tuples, Immutability, and Structural Unpacking",
+            "Dictionaries, Hash Maps, and Frequency Counting",
+            "Sets and Mathematical Set Operations",
+            "List, Dict, and Set Comprehensions"
+          ]
+        },
+        {
+          "title": "File Handling, Serialization & Error Management",
+          "focus": "file I/O, JSON/CSV parsing, and defensive exception handling",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Reading and Writing Text Files with Context Managers",
+            "Parsing and Generating CSV and JSON Data Formats",
+            "Exception Handling (try/except/else/finally)",
+            "Custom Exception Hierarchies and Defensive Validation",
+            "Structured Logging for Application Diagnostics"
+          ]
+        },
+        {
+          "title": "Object-Oriented Programming (OOP) & Design Patterns",
+          "focus": "classes, inheritance, polymorphism, and SOLID principles",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Classes, Instances, Attributes, and Constructors",
+            "Encapsulation, Properties, and Dunder Methods",
+            "Inheritance, Composition, and Method Overriding",
+            "Abstract Base Classes and Polymorphic Interfaces",
+            "Introduction to Factory and Strategy Patterns"
+          ]
+        },
+        {
+          "title": "Algorithms, Recursion & Complexity Analysis",
+          "focus": "Big-O notation, recursion, searching, and sorting",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Asymptotic Time and Space Complexity (Big-O)",
+            "Recursion, Base Cases, and Memoization",
+            "Searching Algorithms (Linear, Binary Search)",
+            "Sorting Algorithms (Merge Sort, Quick Sort, Timsort)",
+            "Stacks, Queues, Linked Lists, and Trees"
+          ]
+        },
+        {
+          "title": "Testing, Debugging & Version Control Workflows",
+          "focus": "unit testing with pytest, debugging, and Git collaboration",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Git Branching, Commits, Merging, and Pull Requests",
+            "Unit Testing Fundamentals with pytest and Assertions",
+            "Fixtures, Parametrized Tests, and Mocking Dependencies",
+            "Interactive Debugging with Breakpoints and Call Stacks",
+            "Code Quality Linting, Type Hints, and CI Checks"
+          ]
+        },
+        {
+          "title": "APIs, Concurrency & Asynchronous Programming",
+          "focus": "HTTP clients, threading, multiprocessing, and asyncio",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Consuming REST APIs and Handling HTTP Responses",
+            "Concurrency vs. Parallelism and the GIL",
+            "Multithreading and ThreadPoolExecutor for I/O Tasks",
+            "Asynchronous Programming with async/await and asyncio",
+            "Multiprocessing for CPU-Bound Workloads"
+          ]
+        },
+        {
+          "title": "Software Architecture, Packaging & Production Deployment",
+          "focus": "clean architecture, CLI tooling, packaging, and capstone engineering",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Clean Architecture and Separation of Concerns",
+            "Building Command-Line Interfaces with argparse/typer",
+            "Memory Profiling and Performance Optimization",
+            "Packaging Python Libraries with pyproject.toml",
+            "Containerization Basics and Production Readiness"
+          ]
+        }
+      ]
+    },
+    "Data Science": {
+      "keywords": ["data science", "pandas", "numpy", "eda", "visualization", "statistics", "analytics", "hypothesis", "cleaning", "sql", "bi", "storytelling"],
+      "tools": ["Python", "Pandas & NumPy", "Matplotlib / Plotly / ECharts", "JupyterLab", "SciPy & Statsmodels", "SQL"],
+      "prerequisites": {
+        "Beginner": ["Basic Python syntax or spreadsheet proficiency", "High-school algebra and descriptive statistics"],
+        "Intermediate": ["Comfortable with Python functions, lists, and dictionaries", "Foundational probability and SQL basics"],
+        "Advanced": ["Solid Python programming and Pandas proficiency", "Calculus, linear algebra, and inferential statistics"]
+      },
+      "resources": [
+        {"title": "Python for Data Analysis (Wes McKinney)", "type": "Book", "level": "Beginner/Intermediate"},
+        {"title": "Pandas Official User Guide", "type": "Documentation", "level": "All"},
+        {"title": "Think Stats: Exploratory Data Analysis", "type": "Book", "level": "Intermediate"},
+        {"title": "Kaggle Learn & Data Visualization Galleries", "type": "Interactive Lab", "level": "All"}
+      ],
+      "module_blueprints": [
+        {
+          "title": "Data Science Ecosystem & Analytical Thinking",
+          "focus": "CRISP-DM lifecycle, Jupyter workflows, and framing data questions",
+          "difficulty_fit": ["Beginner"],
+          "topics": [
+            "Data Science Lifecycle (CRISP-DM) and Business Framing",
+            "Setting Up JupyterLab and Reproducible Notebooks",
+            "Data Types: Structured, Semi-Structured, and Time-Series",
+            "Formulating Measurable Analytical Hypotheses",
+            "Ethics, Data Privacy, and Governance Basics"
+          ]
+        },
+        {
+          "title": "Numerical Computing with NumPy",
+          "focus": "vectorized arrays, broadcasting, and numerical operations",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "N-Dimensional Arrays (ndarray) and Memory Layout",
+            "Vectorized Operations vs. Python Loops",
+            "Indexing, Slicing, Boolean Masking, and Fancy Indexing",
+            "Array Broadcasting and Linear Algebra Primitives",
+            "Random Number Generation and Simulation Basics"
+          ]
+        },
+        {
+          "title": "Data Manipulation & Wrangling with Pandas",
+          "focus": "DataFrames, indexing, grouping, merging, and reshaping",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Series and DataFrames: Construction and Inspection",
+            "Filtering, Sorting, and Multi-Index Selection",
+            "GroupBy Aggregations, Pivot Tables, and Cross-Tabs",
+            "Merging, Joining, and Concatenating Multi-Source Datasets",
+            "Handling Dates, Timezones, and Rolling Windows"
+          ]
+        },
+        {
+          "title": "Data Cleaning, Imputation & Quality Engineering",
+          "focus": "missing data strategies, outlier treatment, and schema validation",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Diagnosing Missingness (MCAR, MAR, MNAR) and Imputation",
+            "Detecting and Treating Outliers (IQR, Z-Score, Winsorization)",
+            "Deduplication, String Normalization, and Regex Cleaning",
+            "Handling Class Imbalance and Data Leakage Checks",
+            "Automated Data Quality Assertions and Pipelines"
+          ]
+        },
+        {
+          "title": "Exploratory Data Analysis (EDA) & Data Storytelling",
+          "focus": "univariate/multivariate analysis and executive visualizations",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Univariate Distributions, Skewness, and Kurtosis",
+            "Bivariate Correlation, Covariance, and Pairwise Analysis",
+            "Designing Effective Charts: Bar, Line, Box, Heatmap, Scatter",
+            "Interactive Visualizations with Plotly and ECharts",
+            "Executive Data Storytelling and Insight Synthesis"
+          ]
+        },
+        {
+          "title": "Probability & Statistical Inference",
+          "focus": "distributions, confidence intervals, and hypothesis testing",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Probability Distributions (Normal, Binomial, Poisson)",
+            "Sampling Theory and Central Limit Theorem",
+            "Confidence Intervals and Standard Error Estimation",
+            "Parametric & Non-Parametric Hypothesis Tests (t-test, Chi-Square, Mann-Whitney)",
+            "ANOVA, Multiple Testing Correction, and Statistical Power"
+          ]
+        },
+        {
+          "title": "SQL & Data Acquisition from APIs and Databases",
+          "focus": "analytical SQL queries, window functions, and API ingestion",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Analytical SQL: Joins, CTEs, and Subqueries",
+            "SQL Window Functions (ROW_NUMBER, RANK, LAG/LEAD)",
+            "Connecting Python to SQL Databases with SQLAlchemy",
+            "Ingesting Data from REST APIs and Web Endpoints",
+            "Efficient Storage Formats: Parquet, Feather, and Arrow"
+          ]
+        },
+        {
+          "title": "Experimentation & A/B Testing Frameworks",
+          "focus": "randomized controlled trials, uplift metrics, and pitfalls",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Designing Controlled A/B and Multivariate Experiments",
+            "Minimum Detectable Effect and Sample Size Calculation",
+            "Evaluating Novelty Effects, Network Interference, and Peeking",
+            "Sequential Testing and Bayesian A/B Analysis",
+            "Communicating Experiment Results to Product Stakeholders"
+          ]
+        },
+        {
+          "title": "Predictive Modeling & Feature Engineering Foundations",
+          "focus": "regression, classification, encoding, and validation",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Train/Validation/Test Splits and Cross-Validation",
+            "Linear & Logistic Regression for Tabular Insights",
+            "Feature Encoding, Scaling, and Interaction Terms",
+            "Model Evaluation Metrics (RMSE, MAE, ROC-AUC, PR-AUC)",
+            "Interpreting Coefficients and Feature Importance"
+          ]
+        },
+        {
+          "title": "Time-Series Analysis & Forecasting",
+          "focus": "trend/seasonality decomposition, ARIMA, and business forecasting",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Stationarity, Autocorrelation (ACF/PACF), and Differencing",
+            "Seasonal Decomposition and Moving Average Smoothing",
+            "Exponential Smoothing (Holt-Winters) and ARIMA Models",
+            "Time-Series Cross-Validation (Walk-Forward Splits)",
+            "Building Business Forecasting Dashboards"
+          ]
+        },
+        {
+          "title": "Interactive BI Dashboards & Production Analytics",
+          "focus": "Streamlit dashboards, automated reporting, and stakeholder delivery",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Designing KPI Hierarchies and Metric Definitions",
+            "Building Interactive Analytics Apps with Streamlit",
+            "Caching, Query Optimization, and Automated Refreshes",
+            "Generating Scheduled PDF/HTML Stakeholder Reports",
+            "End-to-End Analytics Capstone Presentation"
+          ]
+        }
+      ]
+    },
+    "Web Development": {
+      "keywords": ["web", "html", "css", "javascript", "react", "frontend", "backend", "api", "rest", "fastapi", "django", "node", "responsive", "http"],
+      "tools": ["HTML5 & CSS3", "JavaScript (ES6+)", "React / Next.js", "FastAPI / Node.js", "Git", "Browser DevTools"],
+      "prerequisites": {
+        "Beginner": ["Basic computer navigation and text editor usage", "Curiosity about how websites and browsers work"],
+        "Intermediate": ["Foundational HTML, CSS, and JavaScript syntax", "Basic Git commands and HTTP request concepts"],
+        "Advanced": ["Experience building CRUD web apps", "Understanding of async JS, REST APIs, and relational/NoSQL databases"]
+      },
+      "resources": [
+        {"title": "MDN Web Docs (Mozilla Developer Network)", "type": "Documentation", "level": "All"},
+        {"title": "Eloquent JavaScript (Marijn Haverbeke)", "type": "Book", "level": "Beginner/Intermediate"},
+        {"title": "web.dev Learn Responsive Design & Accessibility", "type": "Interactive Guide", "level": "All"},
+        {"title": "FastAPI & React Official Documentation", "type": "Documentation", "level": "Intermediate/Advanced"}
+      ],
+      "module_blueprints": [
+        {
+          "title": "Web Architecture & Semantic HTML5",
+          "focus": "client-server model, HTTP, semantic markup, and accessibility",
+          "difficulty_fit": ["Beginner"],
+          "topics": [
+            "How the Web Works: DNS, HTTP/HTTPS, and Browser Rendering",
+            "HTML5 Document Structure and Semantic Landmarks",
+            "Forms, Native Input Validation, and Media Elements",
+            "Web Accessibility (WCAG, ARIA, Keyboard Navigation)",
+            "SEO-Friendly Metadata and Clean Markup"
+          ]
+        },
+        {
+          "title": "Modern CSS3, Flexbox, Grid & Responsive Design",
+          "focus": "cascade, box model, Flexbox, CSS Grid, and mobile-first layouts",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Selectors, Specificity, Cascade, and Custom Properties",
+            "Box Model, Positioning, and Fluid Typography",
+            "One-Dimensional Layouts with CSS Flexbox",
+            "Two-Dimensional Layouts with CSS Grid",
+            "Media Queries, Container Queries, and Responsive Breakpoints"
+          ]
+        },
+        {
+          "title": "JavaScript Fundamentals & DOM Manipulation",
+          "focus": "ES6+ syntax, DOM events, and interactive client behavior",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Variables (let/const), Scope, Closures, and Arrow Functions",
+            "Arrays, Objects, Destructuring, and Spread Syntax",
+            "Querying and Mutating the DOM Safely",
+            "Event Bubbling, Delegation, and Form Interception",
+            "Client-Side Storage (localStorage, sessionStorage)"
+          ]
+        },
+        {
+          "title": "Asynchronous JavaScript & Browser APIs",
+          "focus": "Promises, async/await, Fetch API, and error handling",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Event Loop, Callbacks, and Promise Chains",
+            "Modern Async Flows with async/await and try/catch",
+            "Consuming REST APIs via Fetch and Handling JSON",
+            "Debouncing, Throttling, and Optimistic UI Updates",
+            "Browser DevTools Network & Performance Profiling"
+          ]
+        },
+        {
+          "title": "Component-Driven Frontend Architecture",
+          "focus": "React components, state management, hooks, and routing",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "JSX, Reusable Components, and Props Composition",
+            "State Management with useState and useReducer",
+            "Side Effects, Data Fetching, and useEffect Lifecycle",
+            "Client-Side Routing and Protected Routes",
+            "Context API and Global State Patterns"
+          ]
+        },
+        {
+          "title": "Backend API Engineering with Python / Node.js",
+          "focus": "RESTful endpoints, validation, middleware, and OpenAPI",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Designing RESTful Resource Endpoints and Status Codes",
+            "Request Routing, Path/Query Parameters, and Middleware",
+            "Schema Validation with Pydantic / Zod",
+            "Error Handling, CORS Configuration, and Rate Limiting",
+            "Interactive API Documentation with OpenAPI / Swagger"
+          ]
+        },
+        {
+          "title": "Database Integration & Authentication",
+          "focus": "ORM models, migrations, JWT/session auth, and RBAC",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Connecting Web Backends to PostgreSQL / SQLite",
+            "ORM Data Modeling and Schema Migrations",
+            "Password Hashing (bcrypt/argon2) and Session Management",
+            "JWT Authentication, OAuth2 Flows, and Role-Based Access",
+            "Protecting Against OWASP Top 10 (XSS, CSRF, SQLi)"
+          ]
+        },
+        {
+          "title": "Full-Stack Testing & Quality Assurance",
+          "focus": "unit, integration, and end-to-end Playwright testing",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Unit Testing Frontend Components and Utility Logic",
+            "API Integration Testing with Test Clients",
+            "End-to-End Browser Testing with Playwright",
+            "Accessibility Auditing and Lighthouse Core Web Vitals",
+            "Automated CI Test Pipelines"
+          ]
+        },
+        {
+          "title": "Web Performance, Caching & State Synchronization",
+          "focus": "bundle splitting, HTTP caching, SSR, and real-time updates",
+          "difficulty_fit": ["Advanced"],
+          "topics": [
+            "Critical Rendering Path and Core Web Vitals (LCP, INP, CLS)",
+            "Code Splitting, Lazy Loading, and Asset Optimization",
+            "HTTP Caching Headers, CDNs, and Redis Caching",
+            "Server-Side Rendering (SSR) vs. Static Site Generation",
+            "Real-Time Communication with WebSockets and SSE"
+          ]
+        },
+        {
+          "title": "Deployment, DevOps & Production Web Hosting",
+          "focus": "containerization, CI/CD, TLS, monitoring, and launch",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Environment Variables and Twelve-Factor App Configuration",
+            "Building Production Bundles and Docker Containers",
+            "Reverse Proxies, HTTPS/TLS, and Custom Domains",
+            "Structured Application Logging and Error Monitoring",
+            "End-to-End Full-Stack Capstone Deployment"
+          ]
+        }
+      ]
+    },
+    "Artificial Intelligence and Machine Learning": {
+      "keywords": ["ai", "machine learning", "ml", "deep learning", "neural", "nlp", "transformer", "llm", "scikit-learn", "pytorch", "classification", "clustering", "mlops"],
+      "tools": ["Python", "Scikit-learn", "PyTorch / TensorFlow", "NLTK / HuggingFace", "Pandas & NumPy", "MLflow"],
+      "prerequisites": {
+        "Beginner": ["Basic Python programming", "High-school algebra and elementary probability"],
+        "Intermediate": ["Python, NumPy, and Pandas proficiency", "Linear algebra, calculus derivatives, and statistics"],
+        "Advanced": ["Strong Python & ML pipeline experience", "Multivariable calculus, matrix calculus, and probability theory"]
+      },
+      "resources": [
+        {"title": "Hands-On Machine Learning with Scikit-Learn, Keras & PyTorch", "type": "Book", "level": "Intermediate"},
+        {"title": "Scikit-learn & PyTorch Official Documentation", "type": "Documentation", "level": "All"},
+        {"title": "Speech and Language Processing (Jurafsky & Martin)", "type": "Book", "level": "Intermediate/Advanced"},
+        {"title": "Deep Learning (Goodfellow, Bengio, Courville)", "type": "Book", "level": "Advanced"}
+      ],
+      "module_blueprints": [
+        {
+          "title": "Foundations of AI & Machine Learning Paradigms",
+          "focus": "supervised/unsupervised/RL taxonomy and ML system lifecycle",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "History of AI, Symbolic vs. Statistical Learning",
+            "Supervised, Unsupervised, Semi-Supervised, and Reinforcement Learning",
+            "Anatomy of an End-to-End ML Pipeline",
+            "Bias-Variance Trade-off, Underfitting, and Overfitting",
+            "Responsible AI, Fairness, and Model Governance"
+          ]
+        },
+        {
+          "title": "Mathematical & Feature Foundations for ML",
+          "focus": "vectors, gradients, feature scaling, and encoding pipelines",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Vectors, Matrices, Eigenvalues, and Projections",
+            "Gradient Descent Intuition and Loss Surfaces",
+            "Feature Scaling, Polynomial Features, and Target Encoding",
+            "Building Leak-Free Scikit-learn ColumnTransformers and Pipelines",
+            "Handling High-Cardinality and Imbalanced Datasets"
+          ]
+        },
+        {
+          "title": "Supervised Learning: Regression & Regularization",
+          "focus": "OLS, Ridge, Lasso, ElasticNet, and diagnostic analysis",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Simple & Multiple Linear Regression Formulations",
+            "Regularization: L1 (Lasso), L2 (Ridge), and ElasticNet",
+            "Residual Analysis and Regression Assumptions",
+            "Non-Linear Regression with Splines and Kernel Ridge",
+            "Evaluating Regression Models (R2, RMSE, MAPE)"
+          ]
+        },
+        {
+          "title": "Supervised Learning: Classification & Decision Boundaries",
+          "focus": "logistic regression, SVMs, k-NN, and probability calibration",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Logistic Regression, Log-Odds, and Cross-Entropy Loss",
+            "Support Vector Machines and the Kernel Trick",
+            "k-Nearest Neighbors and Naive Bayes Classifiers",
+            "Threshold Tuning, ROC-AUC, Precision-Recall, and F1",
+            "Probability Calibration and Cost-Sensitive Classification"
+          ]
+        },
+        {
+          "title": "Tree Ensembles & Gradient Boosting Systems",
+          "focus": "decision trees, Random Forests, XGBoost, and SHAP",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Decision Trees: Gini Impurity, Entropy, and Pruning",
+            "Bagging and Random Forests for Variance Reduction",
+            "Gradient Boosting Machines (XGBoost, LightGBM, CatBoost)",
+            "Hyperparameter Optimization with Grid, Random, and Bayesian Search",
+            "Model Explainability with SHAP and Permutation Importance"
+          ]
+        },
+        {
+          "title": "Unsupervised Learning & Dimensionality Reduction",
+          "focus": "clustering, PCA, t-SNE/UMAP, and anomaly detection",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "K-Means, Hierarchical Clustering, and DBSCAN",
+            "Cluster Evaluation (Silhouette Score, Davies-Bouldin)",
+            "Principal Component Analysis (PCA) and SVD",
+            "Non-Linear Manifold Learning (t-SNE and UMAP)",
+            "Anomaly Detection with Isolation Forests and One-Class SVM"
+          ]
+        },
+        {
+          "title": "Neural Networks & Deep Learning Architectures",
+          "focus": "backpropagation, CNNs, normalization, and PyTorch training loops",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Perceptrons, Activation Functions, and Backpropagation",
+            "Optimizers (SGD, Momentum, AdamW) and Learning Rate Schedules",
+            "Regularization: Dropout, BatchNorm, LayerNorm, Weight Decay",
+            "Convolutional Neural Networks (CNNs) and Transfer Learning",
+            "Building Custom Training Loops in PyTorch"
+          ]
+        },
+        {
+          "title": "Natural Language Processing (NLP) & Text Intelligence",
+          "focus": "tokenization, TF-IDF, embeddings, and sequence modeling",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Text Preprocessing, Tokenization, Stemming, and Lemmatization",
+            "POS Tagging, Named Entity Recognition, and Syntactic Parsing",
+            "Bag-of-Words, TF-IDF, and Document Similarity Metrics",
+            "Dense Word & Sentence Embeddings (Word2Vec, Bi-Encoders)",
+            "Topic Modeling and Text Classification Pipelines"
+          ]
+        },
+        {
+          "title": "Transformers, Generative AI & RAG Architectures",
+          "focus": "self-attention, LLMs, fine-tuning, and retrieval-augmented generation",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Self-Attention, Positional Encoding, and Transformer Blocks",
+            "Pre-Trained Language Models and Parameter-Efficient Fine-Tuning (LoRA)",
+            "Prompt Engineering, Structured Outputs, and Evaluation",
+            "Vector Databases and Retrieval-Augmented Generation (RAG)",
+            "Hallucination Mitigation, Guardrails, and AI Safety"
+          ]
+        },
+        {
+          "title": "MLOps, Model Serving & Production Monitoring",
+          "focus": "experiment tracking, model registries, API serving, and drift",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Experiment Tracking and Artifact Versioning with MLflow",
+            "Model Serialization, Quantization, and ONNX Inference",
+            "Serving ML Models via FastAPI and Docker Containers",
+            "Monitoring Data Drift, Concept Drift, and Prediction Latency",
+            "Automated Retraining Pipelines and Capstone Delivery"
+          ]
+        }
+      ]
+    },
+    "Cybersecurity": {
+      "keywords": ["security", "cybersecurity", "network", "encryption", "cryptography", "penetration", "owasp", "soc", "siem", "firewall", "threat", "zero trust", "iam"],
+      "tools": ["Wireshark", "Nmap", "Linux CLI", "OpenSSL", "OWASP ZAP", "Python Security Scripts"],
+      "prerequisites": {
+        "Beginner": ["Basic OS navigation (Windows/Linux)", "Understanding of basic internet/IP concepts"],
+        "Intermediate": ["TCP/IP networking fundamentals", "Basic Linux shell scripting and Python basics"],
+        "Advanced": ["System administration and network routing experience", "Familiarity with web protocols and cryptography basics"]
+      },
+      "resources": [
+        {"title": "OWASP Web Security Testing Guide", "type": "Documentation", "level": "All"},
+        {"title": "NIST Cybersecurity Framework (CSF 2.0)", "type": "Standard", "level": "All"},
+        {"title": "The Web Application Hacker's Handbook", "type": "Book", "level": "Intermediate/Advanced"},
+        {"title": "TryHackMe & Hack The Box Defensive/Offensive Paths", "type": "Interactive Lab", "level": "All"}
+      ],
+      "module_blueprints": [
+        {
+          "title": "Cybersecurity Fundamentals & Risk Governance",
+          "focus": "CIA triad, threat actors, risk frameworks, and compliance",
+          "difficulty_fit": ["Beginner"],
+          "topics": [
+            "CIA Triad (Confidentiality, Integrity, Availability) & AAA",
+            "Threat Landscape: Malware, Phishing, Ransomware, Supply Chain",
+            "Risk Assessment, Threat Modeling (STRIDE), and Vulnerability Scoring (CVSS)",
+            "Security Standards: NIST CSF, ISO 27001, SOC 2, GDPR",
+            "Security Policies, Ethics, and Rules of Engagement"
+          ]
+        },
+        {
+          "title": "Network Security & Packet Analysis",
+          "focus": "OSI/TCP-IP security, firewalls, VPNs, and Wireshark inspection",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "TCP/IP, DNS, DHCP, and TLS Protocol Mechanics",
+            "Packet Capture and Deep Inspection with Wireshark",
+            "Firewalls, IDS/IPS, Network Segmentation, and DMZs",
+            "VPNs, IPsec, and Secure Remote Access",
+            "Detecting Port Scans, ARP Spoofing, and DDoS Patterns"
+          ]
+        },
+        {
+          "title": "Operating System & Endpoint Hardening",
+          "focus": "Linux/Windows permissions, process isolation, and patching",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Linux File Permissions, sudoers, and PAM Hardening",
+            "Windows Active Directory, Group Policy, and Registry Security",
+            "Service Minimization, Patch Management, and CIS Benchmarks",
+            "Endpoint Detection & Response (EDR) Telemetry",
+            "Container and Host Sandboxing Basics"
+          ]
+        },
+        {
+          "title": "Applied Cryptography & PKI",
+          "focus": "symmetric/asymmetric encryption, hashing, and TLS certificates",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Symmetric Encryption (AES-GCM) vs. Asymmetric (RSA, ECC)",
+            "Cryptographic Hash Functions (SHA-256) and Password KDFs",
+            "Digital Signatures, HMAC, and Non-Repudiation",
+            "Public Key Infrastructure (PKI), X.509, and Certificate Chains",
+            "Common Cryptographic Pitfalls and Key Management"
+          ]
+        },
+        {
+          "title": "Identity, Access Management (IAM) & Zero Trust",
+          "focus": "SSO, OAuth2/OIDC, MFA, least privilege, and zero-trust architecture",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Authentication Factors, FIDO2/Passkeys, and MFA Hardening",
+            "RBAC, ABAC, and Principle of Least Privilege",
+            "Single Sign-On Protocols: SAML 2.0, OAuth 2.0, and OIDC",
+            "Zero Trust Architecture Principles and Micro-Segmentation",
+            "Privileged Access Management (PAM) and Secrets Vaults"
+          ]
+        },
+        {
+          "title": "Web Application Security & OWASP Top 10",
+          "focus": "injection, XSS, CSRF, SSRF, and secure coding",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "SQL Injection, Command Injection, and Parameterized Defenses",
+            "Cross-Site Scripting (XSS), CSP, and Output Encoding",
+            "Broken Access Control, IDOR, and CSRF Mitigations",
+            "SSRF, Insecure Deserialization, and API Security",
+            "Automated SAST/DAST Scanning in CI/CD Pipelines"
+          ]
+        },
+        {
+          "title": "Ethical Hacking & Vulnerability Assessment",
+          "focus": "reconnaissance, scanning, exploitation basics, and reporting",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Passive & Active Reconnaissance Techniques",
+            "Network Enumeration and Service Fingerprinting with Nmap",
+            "Vulnerability Scanning and False-Positive Triage",
+            "Exploitation Concepts and Post-Exploitation Hygiene",
+            "Writing Actionable Penetration Testing Reports"
+          ]
+        },
+        {
+          "title": "Security Operations (SOC), SIEM & Incident Response",
+          "focus": "log correlation, MITRE ATT&CK, forensics, and containment",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Centralized Logging and SIEM Detection Rules",
+            "Mapping Adversary Behavior to MITRE ATT&CK",
+            "Incident Response Lifecycle (Preparation, Containment, Eradication)",
+            "Memory & Disk Forensics Fundamentals",
+            "Tabletop Exercises and Playbook Automation"
+          ]
+        },
+        {
+          "title": "Cloud & DevSecOps Security",
+          "focus": "cloud IAM, IaC scanning, container security, and supply chain",
+          "difficulty_fit": ["Advanced"],
+          "topics": [
+            "Shared Responsibility Model and Cloud Posture (CSPM)",
+            "Hardening Kubernetes Clusters and Container Images",
+            "Infrastructure-as-Code (Terraform) Security Scanning",
+            "Software Supply Chain Security (SBOM, Artifact Signing)",
+            "Capstone Threat Defense & Audit Simulation"
+          ]
+        }
+      ]
+    },
+    "Cloud Computing": {
+      "keywords": ["cloud", "aws", "azure", "gcp", "docker", "kubernetes", "terraform", "serverless", "devops", "iaas", "ci/cd", "microservices", "s3"],
+      "tools": ["Docker", "Kubernetes", "Terraform", "AWS/GCP/Azure CLI", "GitHub Actions", "Prometheus & Grafana"],
+      "prerequisites": {
+        "Beginner": ["Basic Linux command-line familiarity", "Elementary networking concepts (IP, DNS, HTTP)"],
+        "Intermediate": ["Linux administration and Git workflows", "Basic scripting (Python or Bash) and web APIs"],
+        "Advanced": ["Containerization experience with Docker", "Networking, IAM, and distributed systems fundamentals"]
+      },
+      "resources": [
+        {"title": "Cloud Native Patterns (Cornelia Davis)", "type": "Book", "level": "Intermediate/Advanced"},
+        {"title": "Kubernetes & Terraform Official Docs", "type": "Documentation", "level": "All"},
+        {"title": "AWS Well-Architected Framework Whitepapers", "type": "Architecture Guide", "level": "Intermediate/Advanced"},
+        {"title": "Docker Labs & CNCF Landscape Guides", "type": "Interactive Lab", "level": "All"}
+      ],
+      "module_blueprints": [
+        {
+          "title": "Cloud Computing Paradigms & Core Architecture",
+          "focus": "IaaS/PaaS/SaaS, regions, availability zones, and FinOps",
+          "difficulty_fit": ["Beginner"],
+          "topics": [
+            "Cloud Service Models (IaaS, PaaS, SaaS, FaaS)",
+            "Regions, Availability Zones, Edge Locations, and SLAs",
+            "Virtualization vs. Containers vs. Serverless",
+            "Cloud Economics, Pricing Models, and FinOps Basics",
+            "Navigating Cloud Consoles and CLI Tooling"
+          ]
+        },
+        {
+          "title": "Cloud Networking, VPCs & Content Delivery",
+          "focus": "subnets, routing tables, load balancers, DNS, and CDNs",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Virtual Private Clouds (VPC), Subnets, and CIDR Planning",
+            "Internet Gateways, NAT Gateways, and Route Tables",
+            "Security Groups, Network ACLs, and VPC Peering",
+            "Application & Network Load Balancers and Auto-Scaling",
+            "Managed DNS and Global Content Delivery Networks (CDN)"
+          ]
+        },
+        {
+          "title": "Compute, Storage & Managed Cloud Databases",
+          "focus": "VMs, object storage, block volumes, and managed data tiers",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Virtual Machines, Instance Families, and Spot Pricing",
+            "Object Storage Lifecycle Policies, Replication, and Security",
+            "Block vs. File Storage Performance Tiers",
+            "Managed Relational & NoSQL Databases in the Cloud",
+            "Backup, Snapshots, and Disaster Recovery Strategies"
+          ]
+        },
+        {
+          "title": "Cloud IAM, Governance & Security Posture",
+          "focus": "policies, roles, KMS encryption, and compliance guardrails",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Users, Groups, Roles, and Temporary Credentials (STS)",
+            "Writing Least-Privilege JSON IAM Policies",
+            "Key Management Service (KMS) and Secrets Management",
+            "Audit Trails, CloudTrail, and Organizational Guardrails",
+            "Tagging Strategies and Cost Allocation Governance"
+          ]
+        },
+        {
+          "title": "Containerization with Docker",
+          "focus": "Dockerfiles, multi-stage builds, networking, and registries",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Container Internals: Namespaces, cgroups, and UnionFS",
+            "Writing Optimized Multi-Stage Dockerfiles",
+            "Managing Volumes, Bridge Networks, and Docker Compose",
+            "Image Vulnerability Scanning and Container Registries",
+            "Running Stateless Containerized Microservices"
+          ]
+        },
+        {
+          "title": "Kubernetes Orchestration & Microservices",
+          "focus": "pods, deployments, services, ingress, and Helm",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Kubernetes Control Plane, Nodes, and Cluster Architecture",
+            "Pods, ReplicaSets, Deployments, and Rolling Updates",
+            "Services, Ingress Controllers, ConfigMaps, and Secrets",
+            "Horizontal Pod Autoscaling (HPA) and Resource Quotas",
+            "Packaging Applications with Helm Charts"
+          ]
+        },
+        {
+          "title": "Serverless & Event-Driven Cloud Systems",
+          "focus": "FaaS functions, API gateways, queues, and event buses",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Serverless Functions, Cold Starts, and Execution Limits",
+            "API Gateways and Serverless Backend Patterns",
+            "Message Queues, Pub/Sub Topics, and Dead-Letter Queues",
+            "Event-Driven Workflows and State Machines",
+            "Cost and Performance Optimization for Serverless"
+          ]
+        },
+        {
+          "title": "Infrastructure as Code (IaC) & CI/CD Automation",
+          "focus": "Terraform modules, remote state, and GitOps pipelines",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Declarative Infrastructure with Terraform / OpenTofu",
+            "Managing Remote State, Locking, and Reusable Modules",
+            "CI/CD Pipelines with GitHub Actions",
+            "Blue-Green, Canary, and Progressive Delivery Strategies",
+            "Automated Policy-as-Code Checks"
+          ]
+        },
+        {
+          "title": "Observability, SRE & High-Availability Design",
+          "focus": "metrics, distributed tracing, SLOs, and chaos resilience",
+          "difficulty_fit": ["Advanced"],
+          "topics": [
+            "Three Pillars of Observability: Logs, Metrics, and Traces",
+            "Prometheus Metrics & Grafana Alerting Dashboards",
+            "Defining SLIs, SLOs, and Error Budgets",
+            "Multi-Region Failover and Chaos Engineering Basics",
+            "Production Cloud Architecture Capstone Review"
+          ]
+        }
+      ]
+    },
+    "Database Management": {
+      "keywords": ["database", "sql", "postgresql", "mysql", "nosql", "mongodb", "schema", "normalization", "indexing", "transactions", "acid", "etl", "warehouse"],
+      "tools": ["PostgreSQL", "SQLite / MySQL", "MongoDB / Redis", "DBeaver / pgAdmin", "Python SQLAlchemy / Alembic"],
+      "prerequisites": {
+        "Beginner": ["Basic spreadsheet or tabular data familiarity", "Logical thinking and set concepts"],
+        "Intermediate": ["Basic SELECT/INSERT/UPDATE SQL queries", "Introductory Python or backend programming"],
+        "Advanced": ["Fluency in joins and schema design", "Experience with transactional applications or analytics"]
+      },
+      "resources": [
+        {"title": "Designing Data-Intensive Applications (Martin Kleppmann)", "type": "Book", "level": "Intermediate/Advanced"},
+        {"title": "PostgreSQL Official Documentation", "type": "Documentation", "level": "All"},
+        {"title": "Database Internals (Alex Petrov)", "type": "Book", "level": "Advanced"},
+        {"title": "SQLBolt & Use The Index, Luke", "type": "Interactive Guide", "level": "All"}
+      ],
+      "module_blueprints": [
+        {
+          "title": "Database Systems & Relational Data Modeling",
+          "focus": "DBMS architecture, ER diagrams, keys, and relational algebra",
+          "difficulty_fit": ["Beginner"],
+          "topics": [
+            "File Systems vs. Relational DBMS Architecture",
+            "Entity-Relationship (ER) Modeling and Cardinality",
+            "Primary Keys, Foreign Keys, and Referential Integrity",
+            "Relational Algebra Operations (Select, Project, Join)",
+            "Installing and Navigating PostgreSQL / SQLite"
+          ]
+        },
+        {
+          "title": "Schema Normalization & Data Integrity",
+          "focus": "1NF through BCNF, constraints, and denormalization trade-offs",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Functional Dependencies and Update Anomalies",
+            "First, Second, and Third Normal Forms (1NF–3NF)",
+            "Boyce-Codd Normal Form (BCNF) and Edge Cases",
+            "Check Constraints, Unique Indexes, and Cascading Rules",
+            "Strategic Denormalization for Analytical Read Workloads"
+          ]
+        },
+        {
+          "title": "Core SQL Querying & Multi-Table Joins",
+          "focus": "DDL, DML, filtering, aggregations, and join semantics",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "DDL & DML: Creating Tables, Inserting, Updating, Deleting",
+            "Filtering, Pattern Matching, NULL Semantics, and Sorting",
+            "Aggregations (GROUP BY, HAVING) and Conditional CASE",
+            "INNER, LEFT, RIGHT, FULL OUTER, and SELF Joins",
+            "Subqueries, Correlated Subqueries, and EXISTS"
+          ]
+        },
+        {
+          "title": "Advanced Analytical SQL & Window Functions",
+          "focus": "CTEs, recursive queries, window frames, and JSONB",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Common Table Expressions (CTEs) and Recursive CTEs",
+            "Window Functions (PARTITION BY, ORDER BY, Frames)",
+            "Ranking, Running Totals, Moving Averages, and Cohort Queries",
+            "Views, Materialized Views, and Stored Procedures",
+            "Querying Semi-Structured JSON/JSONB Columns in SQL"
+          ]
+        },
+        {
+          "title": "Indexing, Execution Plans & Query Optimization",
+          "focus": "B-Tree/GIN indexes, EXPLAIN ANALYZE, and tuning slow queries",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Storage Internals: Pages, Heap Files, and B-Tree Indexes",
+            "Composite, Covering, Partial, Hash, and GIN Indexes",
+            "Reading EXPLAIN and EXPLAIN ANALYZE Execution Plans",
+            "Join Algorithms (Nested Loop, Hash Join, Merge Join)",
+            "Diagnosing and Refactoring Slow Queries"
+          ]
+        },
+        {
+          "title": "Transactions, Concurrency Control & ACID Guarantees",
+          "focus": "isolation levels, MVCC, locking, deadlocks, and WAL",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "ACID Properties and Write-Ahead Logging (WAL)",
+            "Concurrency Anomalies (Dirty, Non-Repeatable, Phantom Reads)",
+            "Isolation Levels and Multi-Version Concurrency Control (MVCC)",
+            "Row/Table Locks, Deadlock Detection, and Prevention",
+            "Connection Pooling and High-Throughput Transactions"
+          ]
+        },
+        {
+          "title": "NoSQL Databases & Polyglot Persistence",
+          "focus": "document, key-value, wide-column, and graph databases",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "CAP Theorem, PACELC, and Eventual Consistency",
+            "Document Stores (MongoDB): Modeling Embedded vs. Referenced Data",
+            "Key-Value & In-Memory Caching with Redis",
+            "Columnar and Graph Database Use Cases",
+            "Choosing Between Relational and NoSQL Stores"
+          ]
+        },
+        {
+          "title": "Data Warehousing, Partitioning & Replication",
+          "focus": "OLTP vs. OLAP, star schemas, sharding, and backups",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "OLTP vs. OLAP and Dimensional Modeling (Star/Snowflake)",
+            "Table Partitioning Strategies (Range, List, Hash)",
+            "Primary-Replica Replication and Read Scaling",
+            "Sharding Trade-Offs and Distributed Consensus Basics",
+            "Point-in-Time Recovery (PITR), Migrations, and Security Auditing"
+          ]
+        }
+      ]
+    },
+    "Custom Course": {
+      "keywords": ["custom", "interdisciplinary", "specialized", "applied", "domain", "professional"],
+      "tools": ["Domain-Specific Tooling", "Python / Analytics Toolkit", "Collaborative Documentation", "Project Management Suite"],
+      "prerequisites": {
+        "Beginner": ["Foundational domain interest and digital literacy", "Analytical problem-solving mindset"],
+        "Intermediate": ["Core familiarity with domain concepts and terminology", "Hands-on experience with introductory technical tools"],
+        "Advanced": ["Prior practitioner or academic experience in the subject area", "Ability to design and evaluate complex projects"]
+      },
+      "resources": [
+        {"title": "Curated Industry Standards & Whitepapers", "type": "Reference", "level": "All"},
+        {"title": "Interactive Domain Case Studies & Datasets", "type": "Case Repository", "level": "All"},
+        {"title": "Open-Source Tooling & Official Guides", "type": "Documentation", "level": "Intermediate/Advanced"}
+      ],
+      "module_blueprints": [
+        {
+          "title": "Core Foundations & Domain Landscape",
+          "focus": "foundational terminology, architecture, and industry context",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Core Terminology, Taxonomy, and Conceptual Framework",
+            "Evolution and Modern Industry Landscape",
+            "Key Stakeholders, Workflows, and Value Drivers",
+            "Tooling Ecosystem and Environment Setup",
+            "Ethics, Standards, and Quality Principles"
+          ]
+        },
+        {
+          "title": "Essential Methods & Operational Building Blocks",
+          "focus": "fundamental techniques, workflows, and structured execution",
+          "difficulty_fit": ["Beginner", "Intermediate"],
+          "topics": [
+            "Core Methodologies and Step-by-Step Workflows",
+            "Input Representation, Data Preparation, and Validation",
+            "Standard Operating Patterns and Best Practices",
+            "Common Pitfalls and Troubleshooting Diagnostics",
+            "Guided Hands-On Lab Walkthrough"
+          ]
+        },
+        {
+          "title": "Applied Implementation & System Integration",
+          "focus": "building practical components and connecting workflows",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Designing Modular Components and Interfaces",
+            "Integrating External Data Sources and Tools",
+            "Automation, Scripting, and Repeatability",
+            "Testing Functionality and Verifying Edge Cases",
+            "Applied Scenario Workshop"
+          ]
+        },
+        {
+          "title": "Analytical Evaluation & Performance Optimization",
+          "focus": "benchmarking, KPI metrics, and iterative improvement",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Defining Quantitative Metrics and Success Criteria",
+            "Bottleneck Analysis and Root-Cause Investigation",
+            "Comparing Alternative Approaches and Trade-Offs",
+            "Optimization Techniques and Resource Efficiency",
+            "Peer Review and Quality Assurance Audits"
+          ]
+        },
+        {
+          "title": "Advanced Topics & Specialized Industry Applications",
+          "focus": "scaling, governance, emerging trends, and domain customization",
+          "difficulty_fit": ["Intermediate", "Advanced"],
+          "topics": [
+            "Scaling Solutions for Enterprise Production",
+            "Security, Compliance, and Risk Mitigation",
+            "Emerging Trends and Next-Generation Innovations",
+            "Cross-Functional Collaboration and Documentation",
+            "Real-World Industry Case Synthesis"
+          ]
+        },
+        {
+          "title": "Capstone Synthesis & Executive Delivery",
+          "focus": "end-to-end project execution, validation, and presentation",
+          "difficulty_fit": ["Beginner", "Intermediate", "Advanced"],
+          "topics": [
+            "Scoping and Architecting the Final Capstone Deliverable",
+            "Iterative Build, Testing, and Stakeholder Feedback",
+            "Documentation, Reproducibility, and Handover",
+            "Final Presentation and Portfolio Defense"
+          ]
+        }
+      ]
+    }
+  }
+}

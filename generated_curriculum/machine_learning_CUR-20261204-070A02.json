@@ -1,0 +1,971 @@
+{
+  "course": {
+    "curriculum_id": "CUR-20261204-070A02",
+    "course_name": "Machine Learning",
+    "category": "Artificial Intelligence and Machine Learning",
+    "effective_template_category": "Artificial Intelligence and Machine Learning",
+    "semantic_match_score": 1.0,
+    "difficulty": "Advanced",
+    "duration_weeks": 20,
+    "total_estimated_hours": 180,
+    "hours_per_week": 9,
+    "num_modules": 8,
+    "target_audience": "Data scientists and ML engineers building production AI systems",
+    "learning_objectives": "Engineer gradient boosting ensembles, deep neural networks in PyTorch, NLP transformers, RAG pipelines, and MLOps monitoring.",
+    "objectives_inferred": false,
+    "industry_domain": "Healthcare & Life Sciences",
+    "industry_context": {
+      "use_case": "clinical decision support, patient triage, and EHR analytics",
+      "sample_dataset": "anonymized clinical vitals and hospital readmission records",
+      "project_angle": "HIPAA-aware clinical analytics solution"
+    },
+    "course_description": "A advanced-level, 20-week curriculum on Machine Learning designed for Data scientists and ML engineers building production AI systems. Aligned with Healthcare & Life Sciences standards, the program emphasizes clinical decision support, patient triage, and EHR analytics through structured modules, measurable Bloom's Taxonomy learning outcomes, and hands-on assessments.",
+    "extracted_keywords": [
+      "Engineer Gradient",
+      "Gradient Boosting",
+      "Boosting Ensembles",
+      "Ensembles Deep",
+      "Deep Neural",
+      "Machine",
+      "Networks",
+      "Pytorch",
+      "NLP",
+      "Transformers"
+    ],
+    "prerequisites": [
+      "Strong Python & ML pipeline experience",
+      "Multivariable calculus, matrix calculus, and probability theory"
+    ],
+    "tools_and_technologies": [
+      "Python",
+      "Scikit-learn",
+      "PyTorch / TensorFlow",
+      "NLTK / HuggingFace",
+      "Pandas & NumPy",
+      "MLflow"
+    ],
+    "recommended_resources": [
+      {
+        "title": "Hands-On Machine Learning with Scikit-Learn, Keras & PyTorch",
+        "type": "Book",
+        "level": "Intermediate"
+      },
+      {
+        "title": "Scikit-learn & PyTorch Official Documentation",
+        "type": "Documentation",
+        "level": "All"
+      },
+      {
+        "title": "Speech and Language Processing (Jurafsky & Martin)",
+        "type": "Book",
+        "level": "Intermediate/Advanced"
+      },
+      {
+        "title": "Deep Learning (Goodfellow, Bengio, Courville)",
+        "type": "Book",
+        "level": "Advanced"
+      }
+    ],
+    "created_at": "2026-12-04 13:50 UTC"
+  },
+  "modules": [
+    {
+      "module_number": 1,
+      "title": "Foundations of AI & Machine Learning Paradigms",
+      "focus": "supervised/unsupervised/RL taxonomy and ML system lifecycle",
+      "duration_weeks": 2,
+      "week_label": "Weeks 1–2",
+      "estimated_hours": 18,
+      "prerequisite_modules": [],
+      "topics": [
+        "History of AI, Symbolic vs. Statistical Learning",
+        "Supervised, Unsupervised, Semi-Supervised, and Reinforcement Learning",
+        "Anatomy of an End-to-End ML Pipeline",
+        "Bias-Variance Trade-off, Underfitting, and Overfitting",
+        "Responsible AI, Fairness, and Model Governance",
+        "Advanced Engineer Gradient Optimization in Healthcare Systems"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "explain",
+          "statement": "By the end of this module, students will be able to explain how History of AI, Symbolic vs. Statistical Learning operates in Healthcare workflows."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "examine",
+          "statement": "By the end of this module, students will be able to examine complex requirements and select appropriate Supervised, Unsupervised, Semi-Supervised, and Reinforcement Learning approaches."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "validate",
+          "statement": "By the end of this module, students will be able to validate the effectiveness and reliability of Anatomy of an End-to-End ML Pipeline solutions for Healthcare."
+        },
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "classify",
+          "statement": "By the end of this module, students will be able to classify key trade-offs and principles underlying Bias-Variance Trade-off, Underfitting, and Overfitting."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 1 Quiz: Foundations of AI & Machine Learning Paradigms",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 1",
+          "module_number": 1,
+          "duration": "45 minutes",
+          "weight": 3,
+          "description": "Timed conceptual and scenario-based knowledge check covering Foundations of AI & Machine Learning Paradigms (History of AI, Symbolic vs. Statistical Learning, Supervised, Unsupervised, Semi-Supervised, and Reinforcement Learning)."
+        },
+        {
+          "title": "Module 1 Practical Assignment: Foundations of AI & Machine Learning Paradigms",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 1",
+          "module_number": 1,
+          "duration": "4 hours",
+          "weight": 5,
+          "description": "Hands-on guided lab requiring learners to implement Foundations of AI & Machine Learning Paradigms workflows with Healthcare datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "title": "Supervised Learning: Classification & Decision Boundaries",
+      "focus": "logistic regression, SVMs, k-NN, and probability calibration",
+      "duration_weeks": 2,
+      "week_label": "Weeks 3–4",
+      "estimated_hours": 18,
+      "prerequisite_modules": [
+        "Module 1"
+      ],
+      "topics": [
+        "Logistic Regression, Log-Odds, and Cross-Entropy Loss",
+        "Support Vector Machines and the Kernel Trick",
+        "k-Nearest Neighbors and Naive Bayes Classifiers",
+        "Threshold Tuning, ROC-AUC, Precision-Recall, and F1",
+        "Probability Calibration and Cost-Sensitive Classification"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "apply",
+          "statement": "By the end of this module, students will be able to apply structured solutions utilizing Logistic Regression, Log-Odds, and Cross-Entropy Loss in realistic scenarios."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "differentiate",
+          "statement": "By the end of this module, students will be able to differentiate Support Vector Machines and the Kernel Trick patterns and bottlenecks across Healthcare systems."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "benchmark",
+          "statement": "By the end of this module, students will be able to benchmark competing architectures and defend design decisions for k-Nearest Neighbors and Naive Bayes Classifiers."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "build",
+          "statement": "By the end of this module, students will be able to build Threshold Tuning, ROC-AUC, Precision-Recall, and F1 techniques to solve practical Healthcare problems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 2 Case Study: Supervised Learning: Classification & Decision Boundaries",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 2",
+          "module_number": 2,
+          "duration": "3.5 hours",
+          "weight": 4,
+          "description": "Analytical industry case study examining real-world Healthcare challenges related to Supervised Learning: Classification & Decision Boundaries and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 2 Practical Assignment: Supervised Learning: Classification & Decision Boundaries",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 2",
+          "module_number": 2,
+          "duration": "4 hours",
+          "weight": 4,
+          "description": "Hands-on guided lab requiring learners to implement Supervised Learning: Classification & Decision Boundaries workflows with Healthcare datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "title": "Tree Ensembles & Gradient Boosting Systems",
+      "focus": "decision trees, Random Forests, XGBoost, and SHAP",
+      "duration_weeks": 2,
+      "week_label": "Weeks 5–6",
+      "estimated_hours": 18,
+      "prerequisite_modules": [
+        "Module 2"
+      ],
+      "topics": [
+        "Decision Trees: Gini Impurity, Entropy, and Pruning",
+        "Bagging and Random Forests for Variance Reduction",
+        "Gradient Boosting Machines (XGBoost, LightGBM, CatBoost)",
+        "Hyperparameter Optimization with Grid, Random, and Bayesian Search",
+        "Model Explainability with SHAP and Permutation Importance",
+        "Advanced Boosting Ensembles Optimization in Healthcare Systems"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "execute",
+          "statement": "By the end of this module, students will be able to execute Decision Trees: Gini Impurity, Entropy, and Pruning techniques to solve practical Healthcare problems."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "diagnose",
+          "statement": "By the end of this module, students will be able to diagnose complex requirements and select appropriate Bagging and Random Forests for Variance Reduction approaches."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "justify",
+          "statement": "By the end of this module, students will be able to justify the effectiveness and reliability of Gradient Boosting Machines solutions for Healthcare."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "use",
+          "statement": "By the end of this module, students will be able to use structured solutions utilizing Hyperparameter Optimization with Grid, Random, and Bayesian Search in realistic scenarios."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 3 Quiz: Tree Ensembles & Gradient Boosting Systems",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 3",
+          "module_number": 3,
+          "duration": "45 minutes",
+          "weight": 3,
+          "description": "Timed conceptual and scenario-based knowledge check covering Tree Ensembles & Gradient Boosting Systems (Decision Trees: Gini Impurity, Entropy, and Pruning, Bagging and Random Forests for Variance Reduction)."
+        },
+        {
+          "title": "Module 3 Mini Project: Tree Ensembles & Gradient Boosting Systems",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 3",
+          "module_number": 3,
+          "duration": "8 hours",
+          "weight": 7,
+          "description": "Applied milestone project integrating Decision Trees: Gini Impurity, Entropy, and Pruning, Bagging and Random Forests for Variance Reduction into a working Healthcare-aligned prototype with documentation."
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "title": "Unsupervised Learning & Dimensionality Reduction",
+      "focus": "clustering, PCA, t-SNE/UMAP, and anomaly detection",
+      "duration_weeks": 2,
+      "week_label": "Weeks 7–8",
+      "estimated_hours": 18,
+      "prerequisite_modules": [
+        "Module 3"
+      ],
+      "topics": [
+        "K-Means, Hierarchical Clustering, and DBSCAN",
+        "Cluster Evaluation (Silhouette Score, Davies-Bouldin)",
+        "Principal Component Analysis (PCA) and SVD",
+        "Non-Linear Manifold Learning (t-SNE and UMAP)",
+        "Anomaly Detection with Isolation Forests and One-Class SVM"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "diagnose",
+          "statement": "By the end of this module, students will be able to diagnose complex requirements and select appropriate K-Means, Hierarchical Clustering, and DBSCAN approaches."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "justify",
+          "statement": "By the end of this module, students will be able to justify the effectiveness and reliability of Cluster Evaluation solutions for Healthcare."
+        },
+        {
+          "bloom_level": "Create",
+          "bloom_order": 6,
+          "action_verb": "formulate",
+          "statement": "By the end of this module, students will be able to formulate scalable, production-ready components integrating Principal Component Analysis and SVD."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "profile",
+          "statement": "By the end of this module, students will be able to profile Non-Linear Manifold Learning patterns and bottlenecks across Healthcare systems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 4 Case Study: Unsupervised Learning & Dimensionality Reduction",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 4",
+          "module_number": 4,
+          "duration": "3.5 hours",
+          "weight": 4,
+          "description": "Analytical industry case study examining real-world Healthcare challenges related to Unsupervised Learning & Dimensionality Reduction and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 4 Practical Assignment: Unsupervised Learning & Dimensionality Reduction",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 4",
+          "module_number": 4,
+          "duration": "4 hours",
+          "weight": 5,
+          "description": "Hands-on guided lab requiring learners to implement Unsupervised Learning & Dimensionality Reduction workflows with Healthcare datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "title": "Neural Networks & Deep Learning Architectures",
+      "focus": "backpropagation, CNNs, normalization, and PyTorch training loops",
+      "duration_weeks": 3,
+      "week_label": "Weeks 9–11",
+      "estimated_hours": 27,
+      "prerequisite_modules": [
+        "Module 4"
+      ],
+      "topics": [
+        "Perceptrons, Activation Functions, and Backpropagation",
+        "Optimizers (SGD, Momentum, AdamW) and Learning Rate Schedules",
+        "Regularization: Dropout, BatchNorm, LayerNorm, Weight Decay",
+        "Convolutional Neural Networks (CNNs) and Transfer Learning",
+        "Building Custom Training Loops in PyTorch",
+        "Advanced Deep Neural Optimization in Healthcare Systems"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "investigate",
+          "statement": "By the end of this module, students will be able to investigate Perceptrons, Activation Functions, and Backpropagation patterns and bottlenecks across Healthcare systems."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "assess",
+          "statement": "By the end of this module, students will be able to assess competing architectures and defend design decisions for Optimizers and Learning Rate Schedules."
+        },
+        {
+          "bloom_level": "Create",
+          "bloom_order": 6,
+          "action_verb": "engineer",
+          "statement": "By the end of this module, students will be able to engineer an end-to-end Regularization: Dropout, BatchNorm, LayerNorm, Weight Decay deliverable tailored to Healthcare use cases."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "analyze",
+          "statement": "By the end of this module, students will be able to analyze complex requirements and select appropriate Convolutional Neural Networks and Transfer Learning approaches."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 5 Quiz: Neural Networks & Deep Learning Architectures",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 5",
+          "module_number": 5,
+          "duration": "45 minutes",
+          "weight": 3,
+          "description": "Timed conceptual and scenario-based knowledge check covering Neural Networks & Deep Learning Architectures (Perceptrons, Activation Functions, and Backpropagation, Optimizers (SGD, Momentum, AdamW) and Learning Rate Schedules)."
+        },
+        {
+          "title": "Module 5 Practical Assignment: Neural Networks & Deep Learning Architectures",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 5",
+          "module_number": 5,
+          "duration": "4 hours",
+          "weight": 5,
+          "description": "Hands-on guided lab requiring learners to implement Neural Networks & Deep Learning Architectures workflows with Healthcare datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 6,
+      "title": "Natural Language Processing (NLP) & Text Intelligence",
+      "focus": "tokenization, TF-IDF, embeddings, and sequence modeling",
+      "duration_weeks": 3,
+      "week_label": "Weeks 12–14",
+      "estimated_hours": 27,
+      "prerequisite_modules": [
+        "Module 5"
+      ],
+      "topics": [
+        "Text Preprocessing, Tokenization, Stemming, and Lemmatization",
+        "POS Tagging, Named Entity Recognition, and Syntactic Parsing",
+        "Bag-of-Words, TF-IDF, and Document Similarity Metrics",
+        "Dense Word & Sentence Embeddings (Word2Vec, Bi-Encoders)",
+        "Topic Modeling and Text Classification Pipelines",
+        "Advanced Machine Optimization in Healthcare Systems"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "deconstruct",
+          "statement": "By the end of this module, students will be able to deconstruct complex requirements and select appropriate Text Preprocessing, Tokenization, Stemming, and Lemmatization approaches."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "audit",
+          "statement": "By the end of this module, students will be able to audit the effectiveness and reliability of POS Tagging, Named Entity Recognition, and Syntactic Parsing solutions for Healthcare."
+        },
+        {
+          "bloom_level": "Create",
+          "bloom_order": 6,
+          "action_verb": "design",
+          "statement": "By the end of this module, students will be able to design scalable, production-ready components integrating Bag-of-Words, TF-IDF, and Document Similarity Metrics."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "examine",
+          "statement": "By the end of this module, students will be able to examine Dense Word & Sentence Embeddings patterns and bottlenecks across Healthcare systems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 6 Case Study: Natural Language Processing (NLP) & Text Intelligence",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 6",
+          "module_number": 6,
+          "duration": "3.5 hours",
+          "weight": 4,
+          "description": "Analytical industry case study examining real-world Healthcare challenges related to Natural Language Processing (NLP) & Text Intelligence and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 6 Mini Project: Natural Language Processing (NLP) & Text Intelligence",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 6",
+          "module_number": 6,
+          "duration": "8 hours",
+          "weight": 6,
+          "description": "Applied milestone project integrating Text Preprocessing, Tokenization, Stemming, and Lemmatization, POS Tagging, Named Entity Recognition, and Syntactic Parsing into a working Healthcare-aligned prototype with documentation."
+        }
+      ]
+    },
+    {
+      "module_number": 7,
+      "title": "Transformers, Generative AI & RAG Architectures",
+      "focus": "self-attention, LLMs, fine-tuning, and retrieval-augmented generation",
+      "duration_weeks": 3,
+      "week_label": "Weeks 15–17",
+      "estimated_hours": 27,
+      "prerequisite_modules": [
+        "Module 6"
+      ],
+      "topics": [
+        "Self-Attention, Positional Encoding, and Transformer Blocks",
+        "Pre-Trained Language Models and Parameter-Efficient Fine-Tuning (LoRA)",
+        "Prompt Engineering, Structured Outputs, and Evaluation",
+        "Vector Databases and Retrieval-Augmented Generation (RAG)",
+        "Hallucination Mitigation, Guardrails, and AI Safety",
+        "Advanced Networks Optimization in Healthcare Systems"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "profile",
+          "statement": "By the end of this module, students will be able to profile Self-Attention, Positional Encoding, and Transformer Blocks patterns and bottlenecks across Healthcare systems."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "evaluate",
+          "statement": "By the end of this module, students will be able to evaluate competing architectures and defend design decisions for Pre-Trained Language Models and Parameter-Efficient Fine-Tuning."
+        },
+        {
+          "bloom_level": "Create",
+          "bloom_order": 6,
+          "action_verb": "architect",
+          "statement": "By the end of this module, students will be able to architect an end-to-end Prompt Engineering, Structured Outputs, and Evaluation deliverable tailored to Healthcare use cases."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "differentiate",
+          "statement": "By the end of this module, students will be able to differentiate complex requirements and select appropriate Vector Databases and Retrieval-Augmented Generation approaches."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 7 Quiz: Transformers, Generative AI & RAG Architectures",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 7",
+          "module_number": 7,
+          "duration": "45 minutes",
+          "weight": 3,
+          "description": "Timed conceptual and scenario-based knowledge check covering Transformers, Generative AI & RAG Architectures (Self-Attention, Positional Encoding, and Transformer Blocks, Pre-Trained Language Models and Parameter-Efficient Fine-Tuning (LoRA))."
+        },
+        {
+          "title": "Module 7 Practical Assignment: Transformers, Generative AI & RAG Architectures",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 7",
+          "module_number": 7,
+          "duration": "4 hours",
+          "weight": 6,
+          "description": "Hands-on guided lab requiring learners to implement Transformers, Generative AI & RAG Architectures workflows with Healthcare datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 8,
+      "title": "MLOps, Model Serving & Production Monitoring",
+      "focus": "experiment tracking, model registries, API serving, and drift",
+      "duration_weeks": 3,
+      "week_label": "Weeks 18–20",
+      "estimated_hours": 27,
+      "prerequisite_modules": [
+        "Module 7"
+      ],
+      "topics": [
+        "Experiment Tracking and Artifact Versioning with MLflow",
+        "Model Serialization, Quantization, and ONNX Inference",
+        "Serving ML Models via FastAPI and Docker Containers",
+        "Monitoring Data Drift, Concept Drift, and Prediction Latency",
+        "Automated Retraining Pipelines and Capstone Delivery",
+        "Applied Pytorch for Healthcare Scenarios"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "analyze",
+          "statement": "By the end of this module, students will be able to analyze complex requirements and select appropriate Experiment Tracking and Artifact Versioning with MLflow approaches."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "critique",
+          "statement": "By the end of this module, students will be able to critique the effectiveness and reliability of Model Serialization, Quantization, and ONNX Inference solutions for Healthcare."
+        },
+        {
+          "bloom_level": "Create",
+          "bloom_order": 6,
+          "action_verb": "develop",
+          "statement": "By the end of this module, students will be able to develop scalable, production-ready components integrating Serving ML Models via FastAPI and Docker Containers."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "diagnose",
+          "statement": "By the end of this module, students will be able to diagnose Monitoring Data Drift, Concept Drift, and Prediction Latency patterns and bottlenecks across Healthcare systems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 8 Case Study: MLOps, Model Serving & Production Monitoring",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 8",
+          "module_number": 8,
+          "duration": "3.5 hours",
+          "weight": 4,
+          "description": "Analytical industry case study examining real-world Healthcare challenges related to MLOps, Model Serving & Production Monitoring and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 8 Mini Project: MLOps, Model Serving & Production Monitoring",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 8",
+          "module_number": 8,
+          "duration": "8 hours",
+          "weight": 7,
+          "description": "Applied milestone project integrating Experiment Tracking and Artifact Versioning with MLflow, Model Serialization, Quantization, and ONNX Inference into a working Healthcare-aligned prototype with documentation."
+        }
+      ]
+    }
+  ],
+  "culminating_assessments": [
+    {
+      "title": "Machine Learning — Comprehensive Final Examination",
+      "type": "Final Examination",
+      "scope": "course",
+      "scope_label": "Course Final",
+      "module_number": null,
+      "duration": "3 hours",
+      "weight": 12,
+      "description": "Comprehensive cumulative assessment testing theoretical mastery, architectural reasoning, and problem solving across all modules of Machine Learning."
+    },
+    {
+      "title": "Healthcare Industry Capstone Project",
+      "type": "Capstone Project",
+      "scope": "course",
+      "scope_label": "Capstone",
+      "module_number": null,
+      "duration": "3 weeks",
+      "weight": 15,
+      "description": "End-to-end industry capstone for Machine Learning in the Healthcare domain, including system design, implementation, testing, and stakeholder presentation."
+    }
+  ],
+  "all_assessments": [
+    {
+      "title": "Module 1 Quiz: Foundations of AI & Machine Learning Paradigms",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 1",
+      "module_number": 1,
+      "duration": "45 minutes",
+      "weight": 3,
+      "description": "Timed conceptual and scenario-based knowledge check covering Foundations of AI & Machine Learning Paradigms (History of AI, Symbolic vs. Statistical Learning, Supervised, Unsupervised, Semi-Supervised, and Reinforcement Learning)."
+    },
+    {
+      "title": "Module 1 Practical Assignment: Foundations of AI & Machine Learning Paradigms",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 1",
+      "module_number": 1,
+      "duration": "4 hours",
+      "weight": 5,
+      "description": "Hands-on guided lab requiring learners to implement Foundations of AI & Machine Learning Paradigms workflows with Healthcare datasets or scenarios."
+    },
+    {
+      "title": "Module 2 Case Study: Supervised Learning: Classification & Decision Boundaries",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 2",
+      "module_number": 2,
+      "duration": "3.5 hours",
+      "weight": 4,
+      "description": "Analytical industry case study examining real-world Healthcare challenges related to Supervised Learning: Classification & Decision Boundaries and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 2 Practical Assignment: Supervised Learning: Classification & Decision Boundaries",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 2",
+      "module_number": 2,
+      "duration": "4 hours",
+      "weight": 4,
+      "description": "Hands-on guided lab requiring learners to implement Supervised Learning: Classification & Decision Boundaries workflows with Healthcare datasets or scenarios."
+    },
+    {
+      "title": "Module 3 Quiz: Tree Ensembles & Gradient Boosting Systems",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 3",
+      "module_number": 3,
+      "duration": "45 minutes",
+      "weight": 3,
+      "description": "Timed conceptual and scenario-based knowledge check covering Tree Ensembles & Gradient Boosting Systems (Decision Trees: Gini Impurity, Entropy, and Pruning, Bagging and Random Forests for Variance Reduction)."
+    },
+    {
+      "title": "Module 3 Mini Project: Tree Ensembles & Gradient Boosting Systems",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 3",
+      "module_number": 3,
+      "duration": "8 hours",
+      "weight": 7,
+      "description": "Applied milestone project integrating Decision Trees: Gini Impurity, Entropy, and Pruning, Bagging and Random Forests for Variance Reduction into a working Healthcare-aligned prototype with documentation."
+    },
+    {
+      "title": "Module 4 Case Study: Unsupervised Learning & Dimensionality Reduction",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 4",
+      "module_number": 4,
+      "duration": "3.5 hours",
+      "weight": 4,
+      "description": "Analytical industry case study examining real-world Healthcare challenges related to Unsupervised Learning & Dimensionality Reduction and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 4 Practical Assignment: Unsupervised Learning & Dimensionality Reduction",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 4",
+      "module_number": 4,
+      "duration": "4 hours",
+      "weight": 5,
+      "description": "Hands-on guided lab requiring learners to implement Unsupervised Learning & Dimensionality Reduction workflows with Healthcare datasets or scenarios."
+    },
+    {
+      "title": "Module 5 Quiz: Neural Networks & Deep Learning Architectures",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 5",
+      "module_number": 5,
+      "duration": "45 minutes",
+      "weight": 3,
+      "description": "Timed conceptual and scenario-based knowledge check covering Neural Networks & Deep Learning Architectures (Perceptrons, Activation Functions, and Backpropagation, Optimizers (SGD, Momentum, AdamW) and Learning Rate Schedules)."
+    },
+    {
+      "title": "Module 5 Practical Assignment: Neural Networks & Deep Learning Architectures",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 5",
+      "module_number": 5,
+      "duration": "4 hours",
+      "weight": 5,
+      "description": "Hands-on guided lab requiring learners to implement Neural Networks & Deep Learning Architectures workflows with Healthcare datasets or scenarios."
+    },
+    {
+      "title": "Module 6 Case Study: Natural Language Processing (NLP) & Text Intelligence",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 6",
+      "module_number": 6,
+      "duration": "3.5 hours",
+      "weight": 4,
+      "description": "Analytical industry case study examining real-world Healthcare challenges related to Natural Language Processing (NLP) & Text Intelligence and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 6 Mini Project: Natural Language Processing (NLP) & Text Intelligence",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 6",
+      "module_number": 6,
+      "duration": "8 hours",
+      "weight": 6,
+      "description": "Applied milestone project integrating Text Preprocessing, Tokenization, Stemming, and Lemmatization, POS Tagging, Named Entity Recognition, and Syntactic Parsing into a working Healthcare-aligned prototype with documentation."
+    },
+    {
+      "title": "Module 7 Quiz: Transformers, Generative AI & RAG Architectures",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 7",
+      "module_number": 7,
+      "duration": "45 minutes",
+      "weight": 3,
+      "description": "Timed conceptual and scenario-based knowledge check covering Transformers, Generative AI & RAG Architectures (Self-Attention, Positional Encoding, and Transformer Blocks, Pre-Trained Language Models and Parameter-Efficient Fine-Tuning (LoRA))."
+    },
+    {
+      "title": "Module 7 Practical Assignment: Transformers, Generative AI & RAG Architectures",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 7",
+      "module_number": 7,
+      "duration": "4 hours",
+      "weight": 6,
+      "description": "Hands-on guided lab requiring learners to implement Transformers, Generative AI & RAG Architectures workflows with Healthcare datasets or scenarios."
+    },
+    {
+      "title": "Module 8 Case Study: MLOps, Model Serving & Production Monitoring",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 8",
+      "module_number": 8,
+      "duration": "3.5 hours",
+      "weight": 4,
+      "description": "Analytical industry case study examining real-world Healthcare challenges related to MLOps, Model Serving & Production Monitoring and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 8 Mini Project: MLOps, Model Serving & Production Monitoring",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 8",
+      "module_number": 8,
+      "duration": "8 hours",
+      "weight": 7,
+      "description": "Applied milestone project integrating Experiment Tracking and Artifact Versioning with MLflow, Model Serialization, Quantization, and ONNX Inference into a working Healthcare-aligned prototype with documentation."
+    },
+    {
+      "title": "Machine Learning — Comprehensive Final Examination",
+      "type": "Final Examination",
+      "scope": "course",
+      "scope_label": "Course Final",
+      "module_number": null,
+      "duration": "3 hours",
+      "weight": 12,
+      "description": "Comprehensive cumulative assessment testing theoretical mastery, architectural reasoning, and problem solving across all modules of Machine Learning."
+    },
+    {
+      "title": "Healthcare Industry Capstone Project",
+      "type": "Capstone Project",
+      "scope": "course",
+      "scope_label": "Capstone",
+      "module_number": null,
+      "duration": "3 weeks",
+      "weight": 15,
+      "description": "End-to-end industry capstone for Machine Learning in the Healthcare domain, including system design, implementation, testing, and stakeholder presentation."
+    }
+  ],
+  "statistics": {
+    "total_modules": 8,
+    "total_topics": 46,
+    "total_learning_outcomes": 32,
+    "total_assessments": 18,
+    "total_duration_weeks": 20,
+    "total_estimated_hours": 180,
+    "total_assessment_weight": 100,
+    "avg_topics_per_module": 5.75,
+    "avg_outcomes_per_module": 4.0,
+    "bloom_distribution": [
+      {
+        "bloom_level": "Remember",
+        "count": 0,
+        "percentage": 0.0
+      },
+      {
+        "bloom_level": "Understand",
+        "count": 2,
+        "percentage": 6.2
+      },
+      {
+        "bloom_level": "Apply",
+        "count": 4,
+        "percentage": 12.5
+      },
+      {
+        "bloom_level": "Analyze",
+        "count": 13,
+        "percentage": 40.6
+      },
+      {
+        "bloom_level": "Evaluate",
+        "count": 8,
+        "percentage": 25.0
+      },
+      {
+        "bloom_level": "Create",
+        "count": 5,
+        "percentage": 15.6
+      }
+    ],
+    "assessment_distribution": [
+      {
+        "type": "Practical Assignment",
+        "count": 5,
+        "total_weight": 25
+      },
+      {
+        "type": "Mini Project",
+        "count": 3,
+        "total_weight": 20
+      },
+      {
+        "type": "Case Study",
+        "count": 4,
+        "total_weight": 16
+      },
+      {
+        "type": "Capstone Project",
+        "count": 1,
+        "total_weight": 15
+      },
+      {
+        "type": "Final Examination",
+        "count": 1,
+        "total_weight": 12
+      },
+      {
+        "type": "Quiz",
+        "count": 4,
+        "total_weight": 12
+      }
+    ],
+    "module_breakdown": [
+      {
+        "module_number": 1,
+        "title": "Foundations of AI & Machine Learning Paradigms",
+        "week_label": "Weeks 1–2",
+        "duration_weeks": 2,
+        "estimated_hours": 18,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 8
+      },
+      {
+        "module_number": 2,
+        "title": "Supervised Learning: Classification & Decision Boundaries",
+        "week_label": "Weeks 3–4",
+        "duration_weeks": 2,
+        "estimated_hours": 18,
+        "topic_count": 5,
+        "outcome_count": 4,
+        "assessment_weight": 8
+      },
+      {
+        "module_number": 3,
+        "title": "Tree Ensembles & Gradient Boosting Systems",
+        "week_label": "Weeks 5–6",
+        "duration_weeks": 2,
+        "estimated_hours": 18,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 10
+      },
+      {
+        "module_number": 4,
+        "title": "Unsupervised Learning & Dimensionality Reduction",
+        "week_label": "Weeks 7–8",
+        "duration_weeks": 2,
+        "estimated_hours": 18,
+        "topic_count": 5,
+        "outcome_count": 4,
+        "assessment_weight": 9
+      },
+      {
+        "module_number": 5,
+        "title": "Neural Networks & Deep Learning Architectures",
+        "week_label": "Weeks 9–11",
+        "duration_weeks": 3,
+        "estimated_hours": 27,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 8
+      },
+      {
+        "module_number": 6,
+        "title": "Natural Language Processing (NLP) & Text Intelligence",
+        "week_label": "Weeks 12–14",
+        "duration_weeks": 3,
+        "estimated_hours": 27,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 10
+      },
+      {
+        "module_number": 7,
+        "title": "Transformers, Generative AI & RAG Architectures",
+        "week_label": "Weeks 15–17",
+        "duration_weeks": 3,
+        "estimated_hours": 27,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 9
+      },
+      {
+        "module_number": 8,
+        "title": "MLOps, Model Serving & Production Monitoring",
+        "week_label": "Weeks 18–20",
+        "duration_weeks": 3,
+        "estimated_hours": 27,
+        "topic_count": 6,
+        "outcome_count": 4,
+        "assessment_weight": 11
+      }
+    ],
+    "nlp_metrics": {
+      "total_content_tokens": 586,
+      "unique_concepts": 266,
+      "lexical_diversity": 0.454
+    }
+  }
+}

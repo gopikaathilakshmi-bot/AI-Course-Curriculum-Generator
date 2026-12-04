@@ -1,0 +1,739 @@
+{
+  "course": {
+    "curriculum_id": "CUR-20261204-BA62CE",
+    "course_name": "Python Programming",
+    "category": "Programming",
+    "effective_template_category": "Programming",
+    "semantic_match_score": 1.0,
+    "difficulty": "Beginner",
+    "duration_weeks": 12,
+    "total_estimated_hours": 60,
+    "hours_per_week": 5,
+    "num_modules": 6,
+    "target_audience": "First-year engineering students and aspiring developers",
+    "learning_objectives": "Master Python syntax, control flow, functions, data structures, OOP, file handling, and unit testing.",
+    "objectives_inferred": false,
+    "industry_domain": "General Technology & Software",
+    "industry_context": {
+      "use_case": "enterprise software platforms and developer productivity tools",
+      "sample_dataset": "application telemetry and product usage logs",
+      "project_angle": "scalable SaaS application workflow"
+    },
+    "course_description": "A beginner-level, 12-week curriculum on Python Programming designed for First-year engineering students and aspiring developers. Aligned with General Technology & Software standards, the program emphasizes enterprise software platforms and developer productivity tools through structured modules, measurable Bloom's Taxonomy learning outcomes, and hands-on assessments.",
+    "extracted_keywords": [
+      "Python Programming",
+      "Python Syntax",
+      "Syntax Control",
+      "Control Flow",
+      "Flow Functions",
+      "Data",
+      "Structures",
+      "File",
+      "Handling",
+      "Unit"
+    ],
+    "prerequisites": [
+      "Basic computer literacy and file management",
+      "Logical reasoning and high-school mathematics"
+    ],
+    "tools_and_technologies": [
+      "Python 3.11+",
+      "VS Code",
+      "Git & GitHub",
+      "pytest",
+      "Virtual Environments (venv)"
+    ],
+    "recommended_resources": [
+      {
+        "title": "Official Python Documentation & Tutorial",
+        "type": "Documentation",
+        "level": "All"
+      },
+      {
+        "title": "Automate the Boring Stuff with Python",
+        "type": "Book",
+        "level": "Beginner"
+      },
+      {
+        "title": "Fluent Python (Luciano Ramalho)",
+        "type": "Book",
+        "level": "Intermediate/Advanced"
+      },
+      {
+        "title": "Real Python & Exercism Track",
+        "type": "Interactive Lab",
+        "level": "All"
+      }
+    ],
+    "created_at": "2026-12-04 14:12 UTC"
+  },
+  "modules": [
+    {
+      "module_number": 1,
+      "title": "Programming Foundations & Development Setup",
+      "focus": "environment setup, syntax, variables, and basic I/O",
+      "duration_weeks": 2,
+      "week_label": "Weeks 1–2",
+      "estimated_hours": 10,
+      "prerequisite_modules": [],
+      "topics": [
+        "Installing Runtime & Configuring IDE Workflows",
+        "Variables, Primitive Data Types, and Type Casting",
+        "Arithmetic, Logical, and Comparison Operators",
+        "Standard Input/Output and String Formatting",
+        "Writing Clean, PEP-8 Compliant Scripts"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Remember",
+          "bloom_order": 1,
+          "action_verb": "define",
+          "statement": "By the end of this module, students will be able to define fundamental concepts of Installing Runtime & Configuring IDE Workflows within General Technology."
+        },
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "summarize",
+          "statement": "By the end of this module, students will be able to summarize key trade-offs and principles underlying Variables, Primitive Data Types, and Type Casting."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "execute",
+          "statement": "By the end of this module, students will be able to execute Arithmetic, Logical, and Comparison Operators techniques to solve practical General Technology problems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 1 Quiz: Programming Foundations & Development Setup",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 1",
+          "module_number": 1,
+          "duration": "30 minutes",
+          "weight": 4,
+          "description": "Timed conceptual and scenario-based knowledge check covering Programming Foundations & Development Setup (Installing Runtime & Configuring IDE Workflows, Variables, Primitive Data Types, and Type Casting)."
+        },
+        {
+          "title": "Module 1 Practical Assignment: Programming Foundations & Development Setup",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 1",
+          "module_number": 1,
+          "duration": "2 hours",
+          "weight": 7,
+          "description": "Hands-on guided lab requiring learners to implement Programming Foundations & Development Setup workflows with General Technology datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "title": "Control Flow & Algorithmic Thinking",
+      "focus": "conditional logic, iteration patterns, and problem decomposition",
+      "duration_weeks": 2,
+      "week_label": "Weeks 3–4",
+      "estimated_hours": 10,
+      "prerequisite_modules": [
+        "Module 1"
+      ],
+      "topics": [
+        "Conditional Branching (if/elif/else) and Guard Clauses",
+        "Deterministic Loops (for) and Sentinel Loops (while)",
+        "Loop Control (break, continue) and Nested Iteration",
+        "Problem Decomposition with Pseudocode and Flowcharts",
+        "Tracing Execution and Off-by-One Edge Cases",
+        "General Technology Case Walkthrough: Python Syntax"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Remember",
+          "bloom_order": 1,
+          "action_verb": "identify",
+          "statement": "By the end of this module, students will be able to identify core principles and terminology related to Conditional Branching and Guard Clauses."
+        },
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "interpret",
+          "statement": "By the end of this module, students will be able to interpret how Deterministic Loops and Sentinel Loops operates in General Technology workflows."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "demonstrate",
+          "statement": "By the end of this module, students will be able to demonstrate structured solutions utilizing Loop Control and Nested Iteration in realistic scenarios."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 2 Case Study: Control Flow & Algorithmic Thinking",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 2",
+          "module_number": 2,
+          "duration": "90 minutes",
+          "weight": 5,
+          "description": "Analytical industry case study examining real-world General Technology challenges related to Control Flow & Algorithmic Thinking and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 2 Practical Assignment: Control Flow & Algorithmic Thinking",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 2",
+          "module_number": 2,
+          "duration": "2 hours",
+          "weight": 6,
+          "description": "Hands-on guided lab requiring learners to implement Control Flow & Algorithmic Thinking workflows with General Technology datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "title": "Functions, Scope & Modular Code Design",
+      "focus": "reusable functions, scope rules, and modular packages",
+      "duration_weeks": 2,
+      "week_label": "Weeks 5–6",
+      "estimated_hours": 10,
+      "prerequisite_modules": [
+        "Module 2"
+      ],
+      "topics": [
+        "Defining Functions, Positional and Keyword Arguments",
+        "Return Values, Default Parameters, and *args/**kwargs",
+        "Variable Scope, Closures, and Pure Functions",
+        "Lambda Expressions and Higher-Order Functions",
+        "Organizing Code into Reusable Modules and Packages"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "interpret",
+          "statement": "By the end of this module, students will be able to interpret how Defining Functions, Positional and Keyword Arguments operates in General Technology workflows."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "demonstrate",
+          "statement": "By the end of this module, students will be able to demonstrate structured solutions utilizing Return Values, Default Parameters, and *args/**kwargs in realistic scenarios."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "investigate",
+          "statement": "By the end of this module, students will be able to investigate Variable Scope, Closures, and Pure Functions patterns and bottlenecks across General Technology systems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 3 Quiz: Functions, Scope & Modular Code Design",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 3",
+          "module_number": 3,
+          "duration": "30 minutes",
+          "weight": 4,
+          "description": "Timed conceptual and scenario-based knowledge check covering Functions, Scope & Modular Code Design (Defining Functions, Positional and Keyword Arguments, Return Values, Default Parameters, and *args/**kwargs)."
+        },
+        {
+          "title": "Module 3 Mini Project: Functions, Scope & Modular Code Design",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 3",
+          "module_number": 3,
+          "duration": "4 hours",
+          "weight": 10,
+          "description": "Applied milestone project integrating Defining Functions, Positional and Keyword Arguments, Return Values, Default Parameters, and *args/**kwargs into a working General Technology-aligned prototype with documentation."
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "title": "Core Data Structures & Collections",
+      "focus": "lists, dictionaries, sets, tuples, and comprehensions",
+      "duration_weeks": 2,
+      "week_label": "Weeks 7–8",
+      "estimated_hours": 10,
+      "prerequisite_modules": [
+        "Module 3"
+      ],
+      "topics": [
+        "Lists, Slicing, and In-Place vs. Out-of-Place Operations",
+        "Tuples, Immutability, and Structural Unpacking",
+        "Dictionaries, Hash Maps, and Frequency Counting",
+        "Sets and Mathematical Set Operations",
+        "List, Dict, and Set Comprehensions",
+        "General Technology Case Walkthrough: Control Flow"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "classify",
+          "statement": "By the end of this module, students will be able to classify key trade-offs and principles underlying Lists, Slicing, and In-Place vs. Out-of-Place Operations."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "build",
+          "statement": "By the end of this module, students will be able to build Tuples, Immutability, and Structural Unpacking techniques to solve practical General Technology problems."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "deconstruct",
+          "statement": "By the end of this module, students will be able to deconstruct complex requirements and select appropriate Dictionaries, Hash Maps, and Frequency Counting approaches."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 4 Case Study: Core Data Structures & Collections",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 4",
+          "module_number": 4,
+          "duration": "90 minutes",
+          "weight": 5,
+          "description": "Analytical industry case study examining real-world General Technology challenges related to Core Data Structures & Collections and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 4 Practical Assignment: Core Data Structures & Collections",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 4",
+          "module_number": 4,
+          "duration": "2 hours",
+          "weight": 6,
+          "description": "Hands-on guided lab requiring learners to implement Core Data Structures & Collections workflows with General Technology datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "title": "File Handling, Serialization & Error Management",
+      "focus": "file I/O, JSON/CSV parsing, and defensive exception handling",
+      "duration_weeks": 2,
+      "week_label": "Weeks 9–10",
+      "estimated_hours": 10,
+      "prerequisite_modules": [
+        "Module 4"
+      ],
+      "topics": [
+        "Reading and Writing Text Files with Context Managers",
+        "Parsing and Generating CSV and JSON Data Formats",
+        "Exception Handling (try/except/else/finally)",
+        "Custom Exception Hierarchies and Defensive Validation",
+        "Structured Logging for Application Diagnostics"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "build",
+          "statement": "By the end of this module, students will be able to build Reading and Writing Text Files with Context Managers techniques to solve practical General Technology problems."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "deconstruct",
+          "statement": "By the end of this module, students will be able to deconstruct complex requirements and select appropriate Parsing and Generating CSV and JSON Data Formats approaches."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "audit",
+          "statement": "By the end of this module, students will be able to audit the effectiveness and reliability of Exception Handling solutions for General Technology."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 5 Quiz: File Handling, Serialization & Error Management",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 5",
+          "module_number": 5,
+          "duration": "30 minutes",
+          "weight": 5,
+          "description": "Timed conceptual and scenario-based knowledge check covering File Handling, Serialization & Error Management (Reading and Writing Text Files with Context Managers, Parsing and Generating CSV and JSON Data Formats)."
+        },
+        {
+          "title": "Module 5 Practical Assignment: File Handling, Serialization & Error Management",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 5",
+          "module_number": 5,
+          "duration": "2 hours",
+          "weight": 8,
+          "description": "Hands-on guided lab requiring learners to implement File Handling, Serialization & Error Management workflows with General Technology datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 6,
+      "title": "Testing, Debugging & Version Control Workflows",
+      "focus": "unit testing with pytest, debugging, and Git collaboration",
+      "duration_weeks": 2,
+      "week_label": "Weeks 11–12",
+      "estimated_hours": 10,
+      "prerequisite_modules": [
+        "Module 5"
+      ],
+      "topics": [
+        "Git Branching, Commits, Merging, and Pull Requests",
+        "Unit Testing Fundamentals with pytest and Assertions",
+        "Fixtures, Parametrized Tests, and Mocking Dependencies",
+        "Interactive Debugging with Breakpoints and Call Stacks",
+        "Code Quality Linting, Type Hints, and CI Checks",
+        "Applied Data for General Technology Scenarios"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "use",
+          "statement": "By the end of this module, students will be able to use structured solutions utilizing Git Branching, Commits, Merging, and Pull Requests in realistic scenarios."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "profile",
+          "statement": "By the end of this module, students will be able to profile Unit Testing Fundamentals with pytest and Assertions patterns and bottlenecks across General Technology systems."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "evaluate",
+          "statement": "By the end of this module, students will be able to evaluate competing architectures and defend design decisions for Fixtures, Parametrized Tests, and Mocking Dependencies."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 6 Case Study: Testing, Debugging & Version Control Workflows",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 6",
+          "module_number": 6,
+          "duration": "90 minutes",
+          "weight": 6,
+          "description": "Analytical industry case study examining real-world General Technology challenges related to Testing, Debugging & Version Control Workflows and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 6 Mini Project: Testing, Debugging & Version Control Workflows",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 6",
+          "module_number": 6,
+          "duration": "4 hours",
+          "weight": 9,
+          "description": "Applied milestone project integrating Git Branching, Commits, Merging, and Pull Requests, Unit Testing Fundamentals with pytest and Assertions into a working General Technology-aligned prototype with documentation."
+        }
+      ]
+    }
+  ],
+  "culminating_assessments": [
+    {
+      "title": "Python Programming — Comprehensive Final Examination",
+      "type": "Final Examination",
+      "scope": "course",
+      "scope_label": "Course Final",
+      "module_number": null,
+      "duration": "2 hours",
+      "weight": 15,
+      "description": "Comprehensive cumulative assessment testing theoretical mastery, architectural reasoning, and problem solving across all modules of Python Programming."
+    },
+    {
+      "title": "General Technology Industry Capstone Project",
+      "type": "Capstone Project",
+      "scope": "course",
+      "scope_label": "Capstone",
+      "module_number": null,
+      "duration": "1 week",
+      "weight": 10,
+      "description": "End-to-end industry capstone for Python Programming in the General Technology domain, including system design, implementation, testing, and stakeholder presentation."
+    }
+  ],
+  "all_assessments": [
+    {
+      "title": "Module 1 Quiz: Programming Foundations & Development Setup",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 1",
+      "module_number": 1,
+      "duration": "30 minutes",
+      "weight": 4,
+      "description": "Timed conceptual and scenario-based knowledge check covering Programming Foundations & Development Setup (Installing Runtime & Configuring IDE Workflows, Variables, Primitive Data Types, and Type Casting)."
+    },
+    {
+      "title": "Module 1 Practical Assignment: Programming Foundations & Development Setup",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 1",
+      "module_number": 1,
+      "duration": "2 hours",
+      "weight": 7,
+      "description": "Hands-on guided lab requiring learners to implement Programming Foundations & Development Setup workflows with General Technology datasets or scenarios."
+    },
+    {
+      "title": "Module 2 Case Study: Control Flow & Algorithmic Thinking",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 2",
+      "module_number": 2,
+      "duration": "90 minutes",
+      "weight": 5,
+      "description": "Analytical industry case study examining real-world General Technology challenges related to Control Flow & Algorithmic Thinking and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 2 Practical Assignment: Control Flow & Algorithmic Thinking",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 2",
+      "module_number": 2,
+      "duration": "2 hours",
+      "weight": 6,
+      "description": "Hands-on guided lab requiring learners to implement Control Flow & Algorithmic Thinking workflows with General Technology datasets or scenarios."
+    },
+    {
+      "title": "Module 3 Quiz: Functions, Scope & Modular Code Design",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 3",
+      "module_number": 3,
+      "duration": "30 minutes",
+      "weight": 4,
+      "description": "Timed conceptual and scenario-based knowledge check covering Functions, Scope & Modular Code Design (Defining Functions, Positional and Keyword Arguments, Return Values, Default Parameters, and *args/**kwargs)."
+    },
+    {
+      "title": "Module 3 Mini Project: Functions, Scope & Modular Code Design",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 3",
+      "module_number": 3,
+      "duration": "4 hours",
+      "weight": 10,
+      "description": "Applied milestone project integrating Defining Functions, Positional and Keyword Arguments, Return Values, Default Parameters, and *args/**kwargs into a working General Technology-aligned prototype with documentation."
+    },
+    {
+      "title": "Module 4 Case Study: Core Data Structures & Collections",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 4",
+      "module_number": 4,
+      "duration": "90 minutes",
+      "weight": 5,
+      "description": "Analytical industry case study examining real-world General Technology challenges related to Core Data Structures & Collections and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 4 Practical Assignment: Core Data Structures & Collections",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 4",
+      "module_number": 4,
+      "duration": "2 hours",
+      "weight": 6,
+      "description": "Hands-on guided lab requiring learners to implement Core Data Structures & Collections workflows with General Technology datasets or scenarios."
+    },
+    {
+      "title": "Module 5 Quiz: File Handling, Serialization & Error Management",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 5",
+      "module_number": 5,
+      "duration": "30 minutes",
+      "weight": 5,
+      "description": "Timed conceptual and scenario-based knowledge check covering File Handling, Serialization & Error Management (Reading and Writing Text Files with Context Managers, Parsing and Generating CSV and JSON Data Formats)."
+    },
+    {
+      "title": "Module 5 Practical Assignment: File Handling, Serialization & Error Management",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 5",
+      "module_number": 5,
+      "duration": "2 hours",
+      "weight": 8,
+      "description": "Hands-on guided lab requiring learners to implement File Handling, Serialization & Error Management workflows with General Technology datasets or scenarios."
+    },
+    {
+      "title": "Module 6 Case Study: Testing, Debugging & Version Control Workflows",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 6",
+      "module_number": 6,
+      "duration": "90 minutes",
+      "weight": 6,
+      "description": "Analytical industry case study examining real-world General Technology challenges related to Testing, Debugging & Version Control Workflows and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 6 Mini Project: Testing, Debugging & Version Control Workflows",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 6",
+      "module_number": 6,
+      "duration": "4 hours",
+      "weight": 9,
+      "description": "Applied milestone project integrating Git Branching, Commits, Merging, and Pull Requests, Unit Testing Fundamentals with pytest and Assertions into a working General Technology-aligned prototype with documentation."
+    },
+    {
+      "title": "Python Programming — Comprehensive Final Examination",
+      "type": "Final Examination",
+      "scope": "course",
+      "scope_label": "Course Final",
+      "module_number": null,
+      "duration": "2 hours",
+      "weight": 15,
+      "description": "Comprehensive cumulative assessment testing theoretical mastery, architectural reasoning, and problem solving across all modules of Python Programming."
+    },
+    {
+      "title": "General Technology Industry Capstone Project",
+      "type": "Capstone Project",
+      "scope": "course",
+      "scope_label": "Capstone",
+      "module_number": null,
+      "duration": "1 week",
+      "weight": 10,
+      "description": "End-to-end industry capstone for Python Programming in the General Technology domain, including system design, implementation, testing, and stakeholder presentation."
+    }
+  ],
+  "statistics": {
+    "total_modules": 6,
+    "total_topics": 33,
+    "total_learning_outcomes": 18,
+    "total_assessments": 14,
+    "total_duration_weeks": 12,
+    "total_estimated_hours": 60,
+    "total_assessment_weight": 100,
+    "avg_topics_per_module": 5.5,
+    "avg_outcomes_per_module": 3.0,
+    "bloom_distribution": [
+      {
+        "bloom_level": "Remember",
+        "count": 2,
+        "percentage": 11.1
+      },
+      {
+        "bloom_level": "Understand",
+        "count": 4,
+        "percentage": 22.2
+      },
+      {
+        "bloom_level": "Apply",
+        "count": 6,
+        "percentage": 33.3
+      },
+      {
+        "bloom_level": "Analyze",
+        "count": 4,
+        "percentage": 22.2
+      },
+      {
+        "bloom_level": "Evaluate",
+        "count": 2,
+        "percentage": 11.1
+      },
+      {
+        "bloom_level": "Create",
+        "count": 0,
+        "percentage": 0.0
+      }
+    ],
+    "assessment_distribution": [
+      {
+        "type": "Practical Assignment",
+        "count": 4,
+        "total_weight": 27
+      },
+      {
+        "type": "Mini Project",
+        "count": 2,
+        "total_weight": 19
+      },
+      {
+        "type": "Case Study",
+        "count": 3,
+        "total_weight": 16
+      },
+      {
+        "type": "Final Examination",
+        "count": 1,
+        "total_weight": 15
+      },
+      {
+        "type": "Quiz",
+        "count": 3,
+        "total_weight": 13
+      },
+      {
+        "type": "Capstone Project",
+        "count": 1,
+        "total_weight": 10
+      }
+    ],
+    "module_breakdown": [
+      {
+        "module_number": 1,
+        "title": "Programming Foundations & Development Setup",
+        "week_label": "Weeks 1–2",
+        "duration_weeks": 2,
+        "estimated_hours": 10,
+        "topic_count": 5,
+        "outcome_count": 3,
+        "assessment_weight": 11
+      },
+      {
+        "module_number": 2,
+        "title": "Control Flow & Algorithmic Thinking",
+        "week_label": "Weeks 3–4",
+        "duration_weeks": 2,
+        "estimated_hours": 10,
+        "topic_count": 6,
+        "outcome_count": 3,
+        "assessment_weight": 11
+      },
+      {
+        "module_number": 3,
+        "title": "Functions, Scope & Modular Code Design",
+        "week_label": "Weeks 5–6",
+        "duration_weeks": 2,
+        "estimated_hours": 10,
+        "topic_count": 5,
+        "outcome_count": 3,
+        "assessment_weight": 14
+      },
+      {
+        "module_number": 4,
+        "title": "Core Data Structures & Collections",
+        "week_label": "Weeks 7–8",
+        "duration_weeks": 2,
+        "estimated_hours": 10,
+        "topic_count": 6,
+        "outcome_count": 3,
+        "assessment_weight": 11
+      },
+      {
+        "module_number": 5,
+        "title": "File Handling, Serialization & Error Management",
+        "week_label": "Weeks 9–10",
+        "duration_weeks": 2,
+        "estimated_hours": 10,
+        "topic_count": 5,
+        "outcome_count": 3,
+        "assessment_weight": 13
+      },
+      {
+        "module_number": 6,
+        "title": "Testing, Debugging & Version Control Workflows",
+        "week_label": "Weeks 11–12",
+        "duration_weeks": 2,
+        "estimated_hours": 10,
+        "topic_count": 6,
+        "outcome_count": 3,
+        "assessment_weight": 15
+      }
+    ],
+    "nlp_metrics": {
+      "total_content_tokens": 367,
+      "unique_concepts": 201,
+      "lexical_diversity": 0.548
+    }
+  }
+}

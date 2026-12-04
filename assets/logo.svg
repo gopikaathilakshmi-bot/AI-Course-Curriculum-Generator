@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <defs>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="url(#brandGrad)"/>
+  <path d="M22 14L11 19.5L22 25L33 19.5L22 14Z" fill="#FFFFFF"/>
+  <path d="M14.5 22.5V29.5C14.5 31.4 17.9 33.5 22 33.5C26.1 33.5 29.5 31.4 29.5 29.5V22.5L22 26.2L14.5 22.5Z" fill="#E0E7FF"/>
+  <circle cx="32.5" cy="27" r="2" fill="#99F6E4"/>
+  <text x="52" y="23" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">CurriculAI</text>
+  <text x="52" y="38" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Data Alcott Systems · AI-EI-007</text>
+</svg>

@@ -1,0 +1,650 @@
+{
+  "course": {
+    "curriculum_id": "CUR-20261204-954300",
+    "course_name": "Web Development",
+    "category": "Web Development",
+    "effective_template_category": "Web Development",
+    "semantic_match_score": 1.0,
+    "difficulty": "Beginner",
+    "duration_weeks": 12,
+    "total_estimated_hours": 60,
+    "hours_per_week": 5,
+    "num_modules": 5,
+    "target_audience": "Aspiring full-stack web developers and UI builders",
+    "learning_objectives": "Build accessible HTML5/CSS3 layouts, interactive JavaScript apps, React components, REST APIs, and production deployments.",
+    "objectives_inferred": false,
+    "industry_domain": "E-Commerce & Retail",
+    "industry_context": {
+      "use_case": "demand forecasting, personalized recommendations, and inventory optimization",
+      "sample_dataset": "omnichannel order histories and product catalog metrics",
+      "project_angle": "customer intelligence and storefront optimization engine"
+    },
+    "course_description": "A beginner-level, 12-week curriculum on Web Development designed for Aspiring full-stack web developers and UI builders. Aligned with E-Commerce & Retail standards, the program emphasizes demand forecasting, personalized recommendations, and inventory optimization through structured modules, measurable Bloom's Taxonomy learning outcomes, and hands-on assessments.",
+    "extracted_keywords": [
+      "Web Development",
+      "Accessible Html5/css3",
+      "Html5/css3 Layouts",
+      "Layouts Interactive",
+      "Interactive Javascript",
+      "Apps",
+      "React",
+      "Components",
+      "REST",
+      "APIS"
+    ],
+    "prerequisites": [
+      "Basic computer navigation and text editor usage",
+      "Curiosity about how websites and browsers work"
+    ],
+    "tools_and_technologies": [
+      "HTML5 & CSS3",
+      "JavaScript (ES6+)",
+      "React / Next.js",
+      "FastAPI / Node.js",
+      "Git",
+      "Browser DevTools"
+    ],
+    "recommended_resources": [
+      {
+        "title": "MDN Web Docs (Mozilla Developer Network)",
+        "type": "Documentation",
+        "level": "All"
+      },
+      {
+        "title": "Eloquent JavaScript (Marijn Haverbeke)",
+        "type": "Book",
+        "level": "Beginner/Intermediate"
+      },
+      {
+        "title": "web.dev Learn Responsive Design & Accessibility",
+        "type": "Interactive Guide",
+        "level": "All"
+      },
+      {
+        "title": "FastAPI & React Official Documentation",
+        "type": "Documentation",
+        "level": "Intermediate/Advanced"
+      }
+    ],
+    "created_at": "2026-12-04 13:50 UTC"
+  },
+  "modules": [
+    {
+      "module_number": 1,
+      "title": "Web Architecture & Semantic HTML5",
+      "focus": "client-server model, HTTP, semantic markup, and accessibility",
+      "duration_weeks": 2,
+      "week_label": "Weeks 1–2",
+      "estimated_hours": 10,
+      "prerequisite_modules": [],
+      "topics": [
+        "How the Web Works: DNS, HTTP/HTTPS, and Browser Rendering",
+        "HTML5 Document Structure and Semantic Landmarks",
+        "Forms, Native Input Validation, and Media Elements",
+        "Web Accessibility (WCAG, ARIA, Keyboard Navigation)",
+        "SEO-Friendly Metadata and Clean Markup"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Remember",
+          "bloom_order": 1,
+          "action_verb": "define",
+          "statement": "By the end of this module, students will be able to define fundamental concepts of How the Web Works: DNS, HTTP/HTTPS, and Browser Rendering within E-Commerce."
+        },
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "summarize",
+          "statement": "By the end of this module, students will be able to summarize key trade-offs and principles underlying HTML5 Document Structure and Semantic Landmarks."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "execute",
+          "statement": "By the end of this module, students will be able to execute Forms, Native Input Validation, and Media Elements techniques to solve practical E-Commerce problems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 1 Quiz: Web Architecture & Semantic HTML5",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 1",
+          "module_number": 1,
+          "duration": "30 minutes",
+          "weight": 5,
+          "description": "Timed conceptual and scenario-based knowledge check covering Web Architecture & Semantic HTML5 (How the Web Works: DNS, HTTP/HTTPS, and Browser Rendering, HTML5 Document Structure and Semantic Landmarks)."
+        },
+        {
+          "title": "Module 1 Practical Assignment: Web Architecture & Semantic HTML5",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 1",
+          "module_number": 1,
+          "duration": "2 hours",
+          "weight": 8,
+          "description": "Hands-on guided lab requiring learners to implement Web Architecture & Semantic HTML5 workflows with E-Commerce datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "title": "Modern CSS3, Flexbox, Grid & Responsive Design",
+      "focus": "cascade, box model, Flexbox, CSS Grid, and mobile-first layouts",
+      "duration_weeks": 2,
+      "week_label": "Weeks 3–4",
+      "estimated_hours": 10,
+      "prerequisite_modules": [
+        "Module 1"
+      ],
+      "topics": [
+        "Selectors, Specificity, Cascade, and Custom Properties",
+        "Box Model, Positioning, and Fluid Typography",
+        "One-Dimensional Layouts with CSS Flexbox",
+        "Two-Dimensional Layouts with CSS Grid",
+        "Media Queries, Container Queries, and Responsive Breakpoints",
+        "E-Commerce Case Walkthrough: Accessible Html5/css3"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Remember",
+          "bloom_order": 1,
+          "action_verb": "identify",
+          "statement": "By the end of this module, students will be able to identify core principles and terminology related to Selectors, Specificity, Cascade, and Custom Properties."
+        },
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "interpret",
+          "statement": "By the end of this module, students will be able to interpret how Box Model, Positioning, and Fluid Typography operates in E-Commerce workflows."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "demonstrate",
+          "statement": "By the end of this module, students will be able to demonstrate structured solutions utilizing One-Dimensional Layouts with CSS Flexbox in realistic scenarios."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 2 Case Study: Modern CSS3, Flexbox, Grid & Responsive Design",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 2",
+          "module_number": 2,
+          "duration": "90 minutes",
+          "weight": 6,
+          "description": "Analytical industry case study examining real-world E-Commerce challenges related to Modern CSS3, Flexbox, Grid & Responsive Design and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 2 Practical Assignment: Modern CSS3, Flexbox, Grid & Responsive Design",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 2",
+          "module_number": 2,
+          "duration": "2 hours",
+          "weight": 7,
+          "description": "Hands-on guided lab requiring learners to implement Modern CSS3, Flexbox, Grid & Responsive Design workflows with E-Commerce datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "title": "JavaScript Fundamentals & DOM Manipulation",
+      "focus": "ES6+ syntax, DOM events, and interactive client behavior",
+      "duration_weeks": 2,
+      "week_label": "Weeks 5–6",
+      "estimated_hours": 10,
+      "prerequisite_modules": [
+        "Module 2"
+      ],
+      "topics": [
+        "Variables (let/const), Scope, Closures, and Arrow Functions",
+        "Arrays, Objects, Destructuring, and Spread Syntax",
+        "Querying and Mutating the DOM Safely",
+        "Event Bubbling, Delegation, and Form Interception",
+        "Client-Side Storage (localStorage, sessionStorage)"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Understand",
+          "bloom_order": 2,
+          "action_verb": "interpret",
+          "statement": "By the end of this module, students will be able to interpret how Variables, Scope, Closures, and Arrow Functions operates in E-Commerce workflows."
+        },
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "demonstrate",
+          "statement": "By the end of this module, students will be able to demonstrate structured solutions utilizing Arrays, Objects, Destructuring, and Spread Syntax in realistic scenarios."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "investigate",
+          "statement": "By the end of this module, students will be able to investigate Querying and Mutating the DOM Safely patterns and bottlenecks across E-Commerce systems."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 3 Quiz: JavaScript Fundamentals & DOM Manipulation",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 3",
+          "module_number": 3,
+          "duration": "30 minutes",
+          "weight": 5,
+          "description": "Timed conceptual and scenario-based knowledge check covering JavaScript Fundamentals & DOM Manipulation (Variables (let/const), Scope, Closures, and Arrow Functions, Arrays, Objects, Destructuring, and Spread Syntax)."
+        },
+        {
+          "title": "Module 3 Mini Project: JavaScript Fundamentals & DOM Manipulation",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 3",
+          "module_number": 3,
+          "duration": "4 hours",
+          "weight": 12,
+          "description": "Applied milestone project integrating Variables (let/const), Scope, Closures, and Arrow Functions, Arrays, Objects, Destructuring, and Spread Syntax into a working E-Commerce-aligned prototype with documentation."
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "title": "Asynchronous JavaScript & Browser APIs",
+      "focus": "Promises, async/await, Fetch API, and error handling",
+      "duration_weeks": 3,
+      "week_label": "Weeks 7–9",
+      "estimated_hours": 15,
+      "prerequisite_modules": [
+        "Module 3"
+      ],
+      "topics": [
+        "Event Loop, Callbacks, and Promise Chains",
+        "Modern Async Flows with async/await and try/catch",
+        "Consuming REST APIs via Fetch and Handling JSON",
+        "Debouncing, Throttling, and Optimistic UI Updates",
+        "Browser DevTools Network & Performance Profiling",
+        "E-Commerce Case Walkthrough: Layouts Interactive"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "demonstrate",
+          "statement": "By the end of this module, students will be able to demonstrate structured solutions utilizing Event Loop, Callbacks, and Promise Chains in realistic scenarios."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "investigate",
+          "statement": "By the end of this module, students will be able to investigate Modern Async Flows with async/await and try/catch patterns and bottlenecks across E-Commerce systems."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "assess",
+          "statement": "By the end of this module, students will be able to assess competing architectures and defend design decisions for Consuming REST APIs via Fetch and Handling JSON."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 4 Case Study: Asynchronous JavaScript & Browser APIs",
+          "type": "Case Study",
+          "scope": "module",
+          "scope_label": "Module 4",
+          "module_number": 4,
+          "duration": "90 minutes",
+          "weight": 6,
+          "description": "Analytical industry case study examining real-world E-Commerce challenges related to Asynchronous JavaScript & Browser APIs and proposing trade-off recommendations."
+        },
+        {
+          "title": "Module 4 Practical Assignment: Asynchronous JavaScript & Browser APIs",
+          "type": "Practical Assignment",
+          "scope": "module",
+          "scope_label": "Module 4",
+          "module_number": 4,
+          "duration": "2 hours",
+          "weight": 8,
+          "description": "Hands-on guided lab requiring learners to implement Asynchronous JavaScript & Browser APIs workflows with E-Commerce datasets or scenarios."
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "title": "Component-Driven Frontend Architecture",
+      "focus": "React components, state management, hooks, and routing",
+      "duration_weeks": 3,
+      "week_label": "Weeks 10–12",
+      "estimated_hours": 15,
+      "prerequisite_modules": [
+        "Module 4"
+      ],
+      "topics": [
+        "JSX, Reusable Components, and Props Composition",
+        "State Management with useState and useReducer",
+        "Side Effects, Data Fetching, and useEffect Lifecycle",
+        "Client-Side Routing and Protected Routes",
+        "Context API and Global State Patterns",
+        "Applied Interactive Javascript for E-Commerce Scenarios"
+      ],
+      "learning_outcomes": [
+        {
+          "bloom_level": "Apply",
+          "bloom_order": 3,
+          "action_verb": "build",
+          "statement": "By the end of this module, students will be able to build JSX, Reusable Components, and Props Composition techniques to solve practical E-Commerce problems."
+        },
+        {
+          "bloom_level": "Analyze",
+          "bloom_order": 4,
+          "action_verb": "deconstruct",
+          "statement": "By the end of this module, students will be able to deconstruct complex requirements and select appropriate State Management with useState and useReducer approaches."
+        },
+        {
+          "bloom_level": "Evaluate",
+          "bloom_order": 5,
+          "action_verb": "audit",
+          "statement": "By the end of this module, students will be able to audit the effectiveness and reliability of Side Effects, Data Fetching, and useEffect Lifecycle solutions for E-Commerce."
+        }
+      ],
+      "assessments": [
+        {
+          "title": "Module 5 Quiz: Component-Driven Frontend Architecture",
+          "type": "Quiz",
+          "scope": "module",
+          "scope_label": "Module 5",
+          "module_number": 5,
+          "duration": "30 minutes",
+          "weight": 6,
+          "description": "Timed conceptual and scenario-based knowledge check covering Component-Driven Frontend Architecture (JSX, Reusable Components, and Props Composition, State Management with useState and useReducer)."
+        },
+        {
+          "title": "Module 5 Mini Project: Component-Driven Frontend Architecture",
+          "type": "Mini Project",
+          "scope": "module",
+          "scope_label": "Module 5",
+          "module_number": 5,
+          "duration": "4 hours",
+          "weight": 12,
+          "description": "Applied milestone project integrating JSX, Reusable Components, and Props Composition, State Management with useState and useReducer into a working E-Commerce-aligned prototype with documentation."
+        }
+      ]
+    }
+  ],
+  "culminating_assessments": [
+    {
+      "title": "Web Development — Comprehensive Final Examination",
+      "type": "Final Examination",
+      "scope": "course",
+      "scope_label": "Course Final",
+      "module_number": null,
+      "duration": "2 hours",
+      "weight": 15,
+      "description": "Comprehensive cumulative assessment testing theoretical mastery, architectural reasoning, and problem solving across all modules of Web Development."
+    },
+    {
+      "title": "E-Commerce Industry Capstone Project",
+      "type": "Capstone Project",
+      "scope": "course",
+      "scope_label": "Capstone",
+      "module_number": null,
+      "duration": "1 week",
+      "weight": 10,
+      "description": "End-to-end industry capstone for Web Development in the E-Commerce domain, including system design, implementation, testing, and stakeholder presentation."
+    }
+  ],
+  "all_assessments": [
+    {
+      "title": "Module 1 Quiz: Web Architecture & Semantic HTML5",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 1",
+      "module_number": 1,
+      "duration": "30 minutes",
+      "weight": 5,
+      "description": "Timed conceptual and scenario-based knowledge check covering Web Architecture & Semantic HTML5 (How the Web Works: DNS, HTTP/HTTPS, and Browser Rendering, HTML5 Document Structure and Semantic Landmarks)."
+    },
+    {
+      "title": "Module 1 Practical Assignment: Web Architecture & Semantic HTML5",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 1",
+      "module_number": 1,
+      "duration": "2 hours",
+      "weight": 8,
+      "description": "Hands-on guided lab requiring learners to implement Web Architecture & Semantic HTML5 workflows with E-Commerce datasets or scenarios."
+    },
+    {
+      "title": "Module 2 Case Study: Modern CSS3, Flexbox, Grid & Responsive Design",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 2",
+      "module_number": 2,
+      "duration": "90 minutes",
+      "weight": 6,
+      "description": "Analytical industry case study examining real-world E-Commerce challenges related to Modern CSS3, Flexbox, Grid & Responsive Design and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 2 Practical Assignment: Modern CSS3, Flexbox, Grid & Responsive Design",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 2",
+      "module_number": 2,
+      "duration": "2 hours",
+      "weight": 7,
+      "description": "Hands-on guided lab requiring learners to implement Modern CSS3, Flexbox, Grid & Responsive Design workflows with E-Commerce datasets or scenarios."
+    },
+    {
+      "title": "Module 3 Quiz: JavaScript Fundamentals & DOM Manipulation",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 3",
+      "module_number": 3,
+      "duration": "30 minutes",
+      "weight": 5,
+      "description": "Timed conceptual and scenario-based knowledge check covering JavaScript Fundamentals & DOM Manipulation (Variables (let/const), Scope, Closures, and Arrow Functions, Arrays, Objects, Destructuring, and Spread Syntax)."
+    },
+    {
+      "title": "Module 3 Mini Project: JavaScript Fundamentals & DOM Manipulation",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 3",
+      "module_number": 3,
+      "duration": "4 hours",
+      "weight": 12,
+      "description": "Applied milestone project integrating Variables (let/const), Scope, Closures, and Arrow Functions, Arrays, Objects, Destructuring, and Spread Syntax into a working E-Commerce-aligned prototype with documentation."
+    },
+    {
+      "title": "Module 4 Case Study: Asynchronous JavaScript & Browser APIs",
+      "type": "Case Study",
+      "scope": "module",
+      "scope_label": "Module 4",
+      "module_number": 4,
+      "duration": "90 minutes",
+      "weight": 6,
+      "description": "Analytical industry case study examining real-world E-Commerce challenges related to Asynchronous JavaScript & Browser APIs and proposing trade-off recommendations."
+    },
+    {
+      "title": "Module 4 Practical Assignment: Asynchronous JavaScript & Browser APIs",
+      "type": "Practical Assignment",
+      "scope": "module",
+      "scope_label": "Module 4",
+      "module_number": 4,
+      "duration": "2 hours",
+      "weight": 8,
+      "description": "Hands-on guided lab requiring learners to implement Asynchronous JavaScript & Browser APIs workflows with E-Commerce datasets or scenarios."
+    },
+    {
+      "title": "Module 5 Quiz: Component-Driven Frontend Architecture",
+      "type": "Quiz",
+      "scope": "module",
+      "scope_label": "Module 5",
+      "module_number": 5,
+      "duration": "30 minutes",
+      "weight": 6,
+      "description": "Timed conceptual and scenario-based knowledge check covering Component-Driven Frontend Architecture (JSX, Reusable Components, and Props Composition, State Management with useState and useReducer)."
+    },
+    {
+      "title": "Module 5 Mini Project: Component-Driven Frontend Architecture",
+      "type": "Mini Project",
+      "scope": "module",
+      "scope_label": "Module 5",
+      "module_number": 5,
+      "duration": "4 hours",
+      "weight": 12,
+      "description": "Applied milestone project integrating JSX, Reusable Components, and Props Composition, State Management with useState and useReducer into a working E-Commerce-aligned prototype with documentation."
+    },
+    {
+      "title": "Web Development — Comprehensive Final Examination",
+      "type": "Final Examination",
+      "scope": "course",
+      "scope_label": "Course Final",
+      "module_number": null,
+      "duration": "2 hours",
+      "weight": 15,
+      "description": "Comprehensive cumulative assessment testing theoretical mastery, architectural reasoning, and problem solving across all modules of Web Development."
+    },
+    {
+      "title": "E-Commerce Industry Capstone Project",
+      "type": "Capstone Project",
+      "scope": "course",
+      "scope_label": "Capstone",
+      "module_number": null,
+      "duration": "1 week",
+      "weight": 10,
+      "description": "End-to-end industry capstone for Web Development in the E-Commerce domain, including system design, implementation, testing, and stakeholder presentation."
+    }
+  ],
+  "statistics": {
+    "total_modules": 5,
+    "total_topics": 28,
+    "total_learning_outcomes": 15,
+    "total_assessments": 12,
+    "total_duration_weeks": 12,
+    "total_estimated_hours": 60,
+    "total_assessment_weight": 100,
+    "avg_topics_per_module": 5.6,
+    "avg_outcomes_per_module": 3.0,
+    "bloom_distribution": [
+      {
+        "bloom_level": "Remember",
+        "count": 2,
+        "percentage": 13.3
+      },
+      {
+        "bloom_level": "Understand",
+        "count": 3,
+        "percentage": 20.0
+      },
+      {
+        "bloom_level": "Apply",
+        "count": 5,
+        "percentage": 33.3
+      },
+      {
+        "bloom_level": "Analyze",
+        "count": 3,
+        "percentage": 20.0
+      },
+      {
+        "bloom_level": "Evaluate",
+        "count": 2,
+        "percentage": 13.3
+      },
+      {
+        "bloom_level": "Create",
+        "count": 0,
+        "percentage": 0.0
+      }
+    ],
+    "assessment_distribution": [
+      {
+        "type": "Mini Project",
+        "count": 2,
+        "total_weight": 24
+      },
+      {
+        "type": "Practical Assignment",
+        "count": 3,
+        "total_weight": 23
+      },
+      {
+        "type": "Quiz",
+        "count": 3,
+        "total_weight": 16
+      },
+      {
+        "type": "Final Examination",
+        "count": 1,
+        "total_weight": 15
+      },
+      {
+        "type": "Case Study",
+        "count": 2,
+        "total_weight": 12
+      },
+      {
+        "type": "Capstone Project",
+        "count": 1,
+        "total_weight": 10
+      }
+    ],
+    "module_breakdown": [
+      {
+        "module_number": 1,
+        "title": "Web Architecture & Semantic HTML5",
+        "week_label": "Weeks 1–2",
+        "duration_weeks": 2,
+        "estimated_hours": 10,
+        "topic_count": 5,
+        "outcome_count": 3,
+        "assessment_weight": 13
+      },
+      {
+        "module_number": 2,
+        "title": "Modern CSS3, Flexbox, Grid & Responsive Design",
+        "week_label": "Weeks 3–4",
+        "duration_weeks": 2,
+        "estimated_hours": 10,
+        "topic_count": 6,
+        "outcome_count": 3,
+        "assessment_weight": 13
+      },
+      {
+        "module_number": 3,
+        "title": "JavaScript Fundamentals & DOM Manipulation",
+        "week_label": "Weeks 5–6",
+        "duration_weeks": 2,
+        "estimated_hours": 10,
+        "topic_count": 5,
+        "outcome_count": 3,
+        "assessment_weight": 17
+      },
+      {
+        "module_number": 4,
+        "title": "Asynchronous JavaScript & Browser APIs",
+        "week_label": "Weeks 7–9",
+        "duration_weeks": 3,
+        "estimated_hours": 15,
+        "topic_count": 6,
+        "outcome_count": 3,
+        "assessment_weight": 14
+      },
+      {
+        "module_number": 5,
+        "title": "Component-Driven Frontend Architecture",
+        "week_label": "Weeks 10–12",
+        "duration_weeks": 3,
+        "estimated_hours": 15,
+        "topic_count": 6,
+        "outcome_count": 3,
+        "assessment_weight": 18
+      }
+    ],
+    "nlp_metrics": {
+      "total_content_tokens": 316,
+      "unique_concepts": 189,
+      "lexical_diversity": 0.598
+    }
+  }
+}
